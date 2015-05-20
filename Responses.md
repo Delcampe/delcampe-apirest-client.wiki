@@ -36,7 +36,7 @@
 * [[ResponseSimpleBulk]]
 * [[ResponseTime]]
 * [[ResponseBuyer]]
-* [[ResponseSeller]]
+* [[ResponseSellerToken]]
 * [[ResponseNotification]]
 * [[ResponseNotificationSetting]]
 * [[ResponseCategory]]
