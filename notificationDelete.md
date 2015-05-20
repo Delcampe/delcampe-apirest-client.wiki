@@ -9,7 +9,7 @@ For more information about the Delcampe's notifications, see [[Notifications]].
 
 |Param|Type|Description|Mandatory|
 |---|---|---|---|
-|id|int|id of the notification you want to change. Call [/notification/settings](notificationSettings) to get the IDs of your notifications|mandatory|
+|id|int|id of the notification you want to change. Call [/notification/settings](notificationSettingsGet) to get the IDs of your notifications|mandatory|
 |token|string|secret token (see [/seller](sellerPost))|mandatory|
 
 # Response
