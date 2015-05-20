@@ -36,4 +36,5 @@
  <notification>Email_Member_Account_CloseUnallowed</notification> 
  <notification>Email_Wallet_Transaction_Paid_Buyer</notification> 
  <notification>Email_Buyer_DBC_NotifyLastDays</notification>
-</body>```
+</body>
+```
