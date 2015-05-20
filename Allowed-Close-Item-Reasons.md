@@ -7,7 +7,7 @@ Call this resource to get the list of allowed reasons to close an item, used whe
 
 # Response
 
-format : XML
+* format : XML
 
 ResponseCloseItemReasons, giving you a list of allowed reasons to close an item
 
