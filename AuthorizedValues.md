@@ -2,47 +2,51 @@ On this page, you'll find information on values you can set on different fields 
 
 Here is a list of field names with their authorized fixed values.
 
-id_country
+### id_country
 
-    Country where to add the sale
-    Data type : integer
-    Accepted values and their meaning
-        0 : .net only
-        1 : .fr & .net
-        2 : .de & .net
-        3 : .nl & .net
-        4 : .it & .net
-        5 : .es & .net
-        6 : .co.uk & .net
-        7 : .com & .net
-        8 : .ch & .net
-        9 : .be & .net
-        10 : .at & .net
-        11 : .ca & .net
-        12 : .com.au & .net 
+Country where to add the sale
 
-id_category
+* Data type : integer
+* Accepted values and their meaning
+** 0 : .net only
+** 1 : .fr & .net
+** 2 : .de & .net
+** 3 : .nl & .net
+** 4 : .it & .net
+** 5 : .es & .net
+** 6 : .co.uk & .net
+** 7 : .com & .net
+** 8 : .ch & .net
+** 9 : .be & .net
+** 10 : .at & .net
+** 11 : .ca & .net
+** 12 : .com.au & .net 
 
-    This is the matching category on the Delcampe Marketplace Website
-    Data type : integer
-    Accepted values and their meaning : call /category
-    You can use the following links to get ready-to-use printable list: ALL Categories 
+### id_category
 
-currency
+This is the matching category on the Delcampe Marketplace Website
+    
+* Data type : integer
+* Accepted values and their meaning : call [/category](Category)
+* You can use the following links to get ready-to-use printable list: ALL Categories 
 
-    Currency of the price
-    Data type : string
-    Accepted values and their meanings
-        EUR : Euro
-        USD : United States dollar
-        GBP : Pound sterling
-        CAD : Canadian dollar
-        CHF : Swiss franc 
+### urrency
 
-duration
+Currency of the price
 
-    Duration of the sale
-    Data type : integer
+* Data type : string
+* Accepted values and their meanings
+** EUR : Euro
+** USD : United States dollar
+** GBP : Pound sterling
+** CAD : Canadian dollar
+** CHF : Swiss franc 
+
+### duration
+
+Duration of the sale
+
+*Data type : integer
     Accepted values and their meanings
         7 : sale duration of 7 days
         10 : sale duration of 10 days
