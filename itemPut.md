@@ -11,7 +11,7 @@ You can also call this resource to restart a non sold closed item.
 |---|---|---|---|
 |id|int|id of the item you want to update or restart|mandatory|
 |token|string|secret token (see [/seller](sellerPost))|mandatory|
-|data*|array|containing the data to update|mandatory|
+|data*|array|containing the data to update. See [[AuthorizedValues]] to get the list of authorized values.|mandatory|
 
 *: in order to send the data, see PHP code example hereunder
 
