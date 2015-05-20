@@ -1,3 +1,5 @@
+ResponseNotification is an XML containing the available notifications from Delcampe.
+
 ```
 <body>
  <notification>Curl_Default</notification>
