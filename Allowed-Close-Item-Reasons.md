@@ -9,7 +9,7 @@ Call this resource to get the list of allowed reasons to close an item, used whe
 
 * format : XML
 
-ResponseCloseItemReasons, giving you a list of allowed reasons to close an item
+* ResponseCloseItemReasons, giving you a list of allowed reasons to close an item
 
     <body>
         <reason>TestItem</reason>
