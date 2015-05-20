@@ -21,7 +21,7 @@ This resource call will be placed in a queue and processed later.
 
 # Notification
 
-* Seller_Item_Close_Manually
+* [[Seller_Item_Close_Manually]]
 
 # Example (PHP)
 
