@@ -17,8 +17,8 @@ You can also call this resource to restart a non sold closed item.
 
 # Response
 
+* [[ResponseSimple]]
 * format : XML
-* [[ResponseSimple]], gives you more information on the resource call result
 
 # Notification
 
