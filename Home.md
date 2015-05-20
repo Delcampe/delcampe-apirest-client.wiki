@@ -40,4 +40,4 @@ In order to help you, we propose, for each API resource, code samples in PHP. We
 
 ## Feedback and contact
 
-* [[Contact page]]
+* [[Contact]]
