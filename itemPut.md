@@ -10,7 +10,7 @@ You can also call this resource to restart a non sold closed item.
 |parameter|type|description|mandatory|
 |---|---|---|---|
 |ID|int|id of the item you want to update or restart|mandatory|
-|token|string|secret token (see [/seller](sellerPost)|mandatory|
+|token|string|secret token (see [/seller](sellerPost))|mandatory|
 
 # Response
 
