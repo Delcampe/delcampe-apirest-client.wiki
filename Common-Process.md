@@ -34,7 +34,7 @@ It is the easiest situation, a member of Delcampe website has accepted your pric
 
 You can use the API to retrieve the list of all your sold items [/item/fixedprice/closed/sold](ItemFixedPriceClosedSold.md)
 
-# Manage my notifications parameters #
+# Manage my notifications parameters
 
 There are many notification types. You can retrieve the full list with [/notification](Notification.md).
 
