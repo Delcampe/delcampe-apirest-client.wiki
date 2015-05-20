@@ -20,7 +20,7 @@ Call /seller only once per session. Your token will be available during 30 minut
 
    <body>
         <token>MyPersonalToken</token>
-    </body>
+   </body>
 
 # Code example (PHP)
 
