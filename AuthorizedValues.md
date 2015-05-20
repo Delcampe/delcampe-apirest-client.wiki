@@ -8,19 +8,19 @@ Country where to add the sale
 
 * Data type : integer
 * Accepted values and their meaning
-** 0 : .net only
-** 1 : .fr & .net
-** 2 : .de & .net
-** 3 : .nl & .net
-** 4 : .it & .net
-** 5 : .es & .net
-** 6 : .co.uk & .net
-** 7 : .com & .net
-** 8 : .ch & .net
-** 9 : .be & .net
-** 10 : .at & .net
-** 11 : .ca & .net
-** 12 : .com.au & .net 
+    * 0 : .net only
+    * 1 : .fr & .net
+    * 2 : .de & .net
+    * 3 : .nl & .net
+    * 4 : .it & .net
+    * 5 : .es & .net
+    * 6 : .co.uk & .net
+    * 7 : .com & .net
+    * 8 : .ch & .net
+    * 9 : .be & .net
+    * 10 : .at & .net
+    * 11 : .ca & .net
+    * 12 : .com.au & .net 
 
 ### id_category
 
@@ -36,11 +36,11 @@ Currency of the price
 
 * Data type : string
 * Accepted values and their meanings
-** EUR : Euro
-** USD : United States dollar
-** GBP : Pound sterling
-** CAD : Canadian dollar
-** CHF : Swiss franc 
+    * EUR : Euro
+    * USD : United States dollar
+    * GBP : Pound sterling
+    * CAD : Canadian dollar
+    * CHF : Swiss franc 
 
 ### duration
 
