@@ -20,8 +20,8 @@ You can place a maximum of 99 pictures for each item.
 
 # Response
 
+* [[ResponseSimple]]
 * format : XML
-* [[ResponseSimple]], giving you more information on the function call result 
 
 # Notification
 
