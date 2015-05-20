@@ -70,3 +70,14 @@ You can pass an array of data in the CURL command (see the PHP code hereunder);
             )
         )
     );
+
+    //RESOURCE CALL WITH POST METHOD
+
+    $url = 'http://rest.delcampe.net/item?token=MyPersonalToken';
+    $ch = curl_init();
+    curl_setopt ($ch, CURLOPT_URL, $url);
+    curl_setopt ($ch, CURLOPT_POST, true);
+    curl_setopt ($ch, CURLOPT_POSTFIELDS, http_build_query($postData) );
+    curl_setopt ($ch, CURLOPT_FOLLOWLOCATION, true);
+    curl_setopt ($ch, CURLOPT_RETURNTRANSFER, true);
+    $xml_response = curl_exec($ch);
