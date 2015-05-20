@@ -3,3 +3,4 @@
 - [[Authorized Values]]
 - [[Responses]]
 - [[Notifications]]
+- [[Contact]]
