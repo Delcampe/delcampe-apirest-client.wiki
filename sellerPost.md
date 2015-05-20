@@ -16,7 +16,7 @@ Call /seller only once per session. Your token will be available during 30 minut
 # Response
 
 * format : XML
-* example of the response body
+example of the response body:
 
     <body>
         <token>MyPersonalToken</token>
