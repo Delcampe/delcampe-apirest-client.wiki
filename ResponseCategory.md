@@ -2,7 +2,7 @@ ResponseCategory is an XML, returned by some API resources.
 
 # Example
 
-Example of the response body, giving you a list of Delcampe's categories (regarding parent ID set) 
+Example of the response body, giving you a list of Delcampe's categories (regarding parent ID set to 0) 
 
     <body>
         <category>
