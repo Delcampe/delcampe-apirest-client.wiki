@@ -17,7 +17,7 @@ This resource call will be placed in a queue and processed later.
 # Response
 
 * Format : XML
-* ResponseSimple, gives you more information on the resource call result 
+* [[ResponseSimple]], gives you more information on the resource call result 
 
 # Notification
 
