@@ -16,10 +16,9 @@ ResponseSimple is an XML, returned by some API resource. It contains the followi
         </item>
     </body>
 
-<!-- If call failure -->
-<body>
-  <item>
-    <error>You are not the owner of this item!</error>
-  </item>
-</body>
-
+    <!-- If call failure -->
+    <body>
+        <item>
+            <error>You are not the owner of this item!</error>
+        </item>
+    </body>
