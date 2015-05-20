@@ -6,7 +6,7 @@
 |[/item/1234](itemPut)|PUT|Call this resource to update an existing item or to restart a closed item|
 |[/item/1234](itemDelete)|DELETE|Call this resource to close an item on the Delcampe website|
 |[/item/allowedclosereasons](Allowed Close Item Reasons)|GET|Call this resource to get the list of allowed reasons to close an item|
-|/item/auction/opened|GET|Call this resource to get the list of open auction items.|
+|[/item/auction/opened](itemAuctionOpened)|GET|Call this resource to get the list of open auction items.|
 |[/item/auction/closed](itemAuctionClosed)|GET|Call this resource to get the list of unsold closed auction items.|
 |[/item/auction/closed/sold](itemAuctionClosedSold)|GET|Call this resource to get the list of sold closed auction items.|
 |[/item/bulk](itemBulk)|POST|Call this resource to add multiple auction items on the Delcampe website at once.|
