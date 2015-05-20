@@ -14,8 +14,9 @@ You can place a maximum of 99 pictures for each item.
 |Param|Type|Description|Mandatory|
 |---|---|---|---|
 |token|string|secret token|mandatory|
+|data*|array|array of data|mandatory|
 
-You can pass an array of data in the CURL command (see the PHP code hereunder);
+*: You can pass an array of data in the CURL command (see the PHP code hereunder);
 
 # Response
 
