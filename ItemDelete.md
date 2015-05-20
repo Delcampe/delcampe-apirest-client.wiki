@@ -10,7 +10,7 @@ This resource call will be placed in a queue and processed later.
 |Parameter|Type|Description|Mandatory|
 |---|---|---|---|
 |ID|int|id of the item you want to close|mandatory|
-|token|string|secret token |mandatory|
+|token|string|secret token (see [/seller](sellerPost))|mandatory|
 |reason|string|reason why you want to close the item. Call /item/allowedclosereasons to get a list of valid reasons|optional|
 |priority|int|if you need to close immediately an item on Delcampe website, use priority = 1 |optional|
 
