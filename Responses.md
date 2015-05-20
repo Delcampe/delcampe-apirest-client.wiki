@@ -33,7 +33,7 @@
 
 * [[ResponseItem]]
 * [[ResponseSimple]]
-* [ResponseTime](time)
+* [[ResponseTime]]
 * [[ResponseSeller]]
 * [[ResponseNotification]]
 * [[ResponseNotificationSetting]]
