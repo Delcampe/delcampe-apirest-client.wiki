@@ -10,7 +10,7 @@ Now, your item is in a queue. It will be added on the Delcampe's website soon. Y
 
   * [Notifications Seller_Item_Add](Notifications_Seller_Item_Add)
 
-So, check how to [Manage the notifications parameters](CommonProcess#Manage_my_notifications_parameters.md)
+So, check how to [Manage the notifications parameters](Common Process#Manage_my_notifications_parameters)
 
 # How to retrieve an item previously added on the website? #
 
