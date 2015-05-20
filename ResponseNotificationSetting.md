@@ -1,3 +1,5 @@
+ResponseNotificationSetting is an XML containing setting for given notification ID.
+
 ```
 <body>
   <notification_settings>
