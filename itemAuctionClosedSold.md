@@ -4,21 +4,23 @@ If you want, you can pass, after your token, two more parameters. Those 2 parame
 
 # Call
 
-  * syntax : /item/auction/closed/sold?token=MyPersonalToken&startingItem=0&numberOfItems=100&order=asc
+  * syntax : /item/auction/closed/sold?token=:TOKEN&startingItem=:START&numberOfItems=:LIMIT&order=:ORDER
   * HTTP method : GET
 
-  * parameter : _string_ : secret token
-  * parameter : _int_ : (optional) the first item you want to be returned
-  * parameter : _int_ : (optional) the number of items you want to be returned
-  * parameter : _string_ : (optional) 'asc' : returns the items in ascending order; 'desc' : returns the items in descending order
+|Param|Type|Description|Mandatory|
+|---|---|---|---|
+|token|string|secret token (see [/seller](sellerPost))|mandatory|
+|start|int|the first item you want to be returned|optional|
+|limit|int|the number of items you want to be returned|optional|
+|order|string|'asc' : returns the items in ascending order; 'desc' : returns the items in descending order|optional|
 
-  * examples :
+* examples :
     * /item/auction/closed/sold?token=MyPersonalToken&startingItem=0&numberOfItems=100 : returns the first 100 items.
     * /item/auction/closed/sold?token=MyPersonalToken&startingItem=100&numberOfItems=500 : returns 500 items, beginning at the hundredth item.
 
 # Response
+* [[ResponseItem]]
   * format : XML
-  * ResponseItem, giving you a list of sold auction items
 
 # Code example (PHP)
 ```
