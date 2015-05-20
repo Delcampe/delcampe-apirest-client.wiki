@@ -3,4 +3,5 @@
 - [[Authorized Values]]
 - [[Responses]]
 - [[Notifications]]
+- [[REST Documentation]]
 - [[Contact Delcampe]]
