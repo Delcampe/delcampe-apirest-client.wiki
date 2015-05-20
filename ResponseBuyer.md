@@ -1,4 +1,4 @@
-ResponseBuyer is an XML, returned by some API resources.
+ResponseBuyer is an XML, containing buyer data.
 
 # Example
 
