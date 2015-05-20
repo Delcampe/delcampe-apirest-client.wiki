@@ -91,54 +91,59 @@ The new items will be placed in a queue and processed later.
     curl_setopt ($ch, CURLOPT_RETURNTRANSFER, true);
     $xml_response  = curl_exec($ch);
 
-### New fixed price item
+### Mulitple fixed price items
 
-    $postData = array(
-        'type'   => 'auction',
-        'item'   => array(
-            // MANDATORY DATA
-            'id_country'                 => 0,
-            'id_category'                => 80,
-            'fixed_price'                => '1.00', 
-            'currency'                   => 'EUR',
-            'title'                      => 'My title',
-            'personal_reference'         => 'My personal ref',
+    $dataBulk = array('type' => 'fixedPrice', 'items' => array() );
 
+    for ($i = 0; $i < 5; $i++) {
+        $postData = array(
+            'type'   => 'auction',
+            'item'   => array(
+                // MANDATORY DATA
+                'id_country'                 => 0,
+                'id_category'                => 80,
+                'fixed_price'                => '1.00', 
+                'currency'                   => 'EUR',
+                'title'                      => 'My title',
+                'personal_reference'         => 'My personal ref',
+ 
+                //OPTIONAL DATA
+                'qty'                        => 3,
+                'date_end'                   => '2012-01-20 10:00:00',
+                'duration'                   => 10,
+                'description'                => 'My description',
+                'renew'                      => 2,
+                'option_lastminutebidding'   => false,
+                'option_privatebidding'      => false,
+                'option_subtitle'            => false,
+                'subtitle'                   => 'My subtitle',
+                'option_boldtitle'           => false,
+                'option_highlight'           => false,
+                'option_coloredborder'       => false,
+                'option_toplisting'          => false,
+                'option_topcategory'         => false,
+                'option_topmain'             => false,
+                'option_keepoptionsonrenewal'=> false,
+                'prefered_end_day'           => 'mon',
+                'prefered_end_hour'          => '15:00',
                       
-            //OPTIONAL DATA
-            'qty'                        => 3,
-            'date_end'                   => '2012-01-20 10:00:00',
-            'duration'                   => 10,
-            'description'                => 'My description',
-            'renew'                      => 2,
-            'option_lastminutebidding'   => false,
-            'option_privatebidding'      => false,
-            'option_subtitle'            => false,
-            'subtitle'                   => 'My subtitle',
-            'option_boldtitle'           => false,
-            'option_highlight'           => false,
-            'option_coloredborder'       => false,
-            'option_toplisting'          => false,
-            'option_topcategory'         => false,
-            'option_topmain'             => false,
-            'option_keepoptionsonrenewal'=> false,
-            'prefered_end_day'           => 'mon',
-            'prefered_end_hour'          => '15:00',
-                      
-            //OPTIONAL IMAGES
-            'images'      => array(
-                'http://www.mypictures.com/pic1.jpg',
-                'http://www.mypictures.com/pic2.jpg'
+                //OPTIONAL IMAGES
+                'images'      => array(
+                    'http://www.mypictures.com/pic1.jpg',
+                    'http://www.mypictures.com/pic2.jpg'
+                )
             )
-        )
-    );
+        );
+
+        $dataBulk['items'][] = $postData;
+    }
 
     //RESOURCE CALL WITH POST METHOD
-    $url = 'http://rest.delcampe.net/item?token=MyPersonalToken';
+    $url = 'http://rest.delcampe.net/item/bulk?token=MyPersonalToken';
     $ch = curl_init();
     curl_setopt ($ch, CURLOPT_URL, $url);
     curl_setopt ($ch, CURLOPT_POST, true);
-    curl_setopt ($ch, CURLOPT_POSTFIELDS, http_build_query($postData) );
+    curl_setopt ($ch, CURLOPT_POSTFIELDS, http_build_query($dataBulk) );
     curl_setopt ($ch, CURLOPT_FOLLOWLOCATION, true);
     curl_setopt ($ch, CURLOPT_RETURNTRANSFER, true);
-    $xml_response = curl_exec($ch);
+    $xml_response  = curl_exec($ch);
