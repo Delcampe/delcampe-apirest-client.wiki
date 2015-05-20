@@ -1,9 +1,6 @@
 |Resources|HTTP Methods|Description|
 |---|---|---|
 |[/category](category)|GET|Call this resource to get the list of Delcampe's categories|
-
-
-
 |[/item](itemPost)|POST|Call this resource to add a new auction or fixed price item on the Delcampe website.|
 |[/item/bulk](itemBulk)|POST|Call this resource to add multiple auction items on the Delcampe website at once.|
 |[/item/1234](itemPut)|PUT|Call this resource to update an existing item or to restart a closed item|
@@ -19,7 +16,6 @@
 |/item/reference/MyPersonalReference|GET|Call this resource to get data on a specified item, giving a personal reference|
 |item/1234/buyer|GET|Call this ressource to get the data of one of your buyers|
 |item/1234/buyer/rating|POST|Call this ressource to give a feedback to one of your buyers|
-
 |/notification|GET|Call this resource to get a list of available notifications.|
 |/notification/1234|DELETE|Call this resource to change the status (on/off) of a specific notification|
 |/notification/settings|GET|Call this resource to get your notifications settings.|
