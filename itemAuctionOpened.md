@@ -5,7 +5,7 @@ If you want, you can pass, after your token, two more parameters. Those 2 parame
 # Call
 
 * syntax : /item/auction/opened?token=:TOKEN&startingItem=:START&numberOfItems=:LIMIT&order=:ORDER
-  * HTTP method : GET
+* HTTP method : GET
 
 |Param|Type|Description|Mandatory|
 |---|---|---|---|
