@@ -1,4 +1,4 @@
-ResponseItem is an XML, returned by some API resources :
+ResponseItem is an XML, containing item data.
 
 # Example
 
