@@ -10,7 +10,7 @@
 |/item/auction/closed|GET|Call this resource to get the list of unsold closed auction items.|
 |/item/auction/closed/sold|GET|Call this resource to get the list of sold closed auction items.|
 |[/item/bulk](itemBulk)|POST|Call this resource to add multiple auction items on the Delcampe website at once.|
-|item/1234/buyer|GET|Call this ressource to get the data of one of your buyers|
+|[item/1234/buyer](buyerInfo)|GET|Call this ressource to get the data of one of your buyers|
 |item/1234/buyer/rating|POST|Call this ressource to give a feedback to one of your buyers|
 |/item/fixedprice/opened|GET|Call this resource to get the list of open fixed price items|
 |/item/fixedprice/closed|GET|Call this resource to get the list of unsold closed fixed price items.|
