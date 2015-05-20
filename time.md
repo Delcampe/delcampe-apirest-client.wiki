@@ -7,7 +7,7 @@ Call this resource to get Delcampe's server time
 
 # Response
 
-format : XML
+* format : XML
 
 response : timestamp : Delcampe's server time
 
