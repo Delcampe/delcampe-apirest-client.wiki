@@ -25,8 +25,8 @@ You can place a maximum of 99 pictures for each item.
 
 # Notification
 
-* Seller_Item_Add
-* Seller_Item_Add_Error_Image 
+* [[Seller_Item_Add]]
+* [[Seller_Item_Add_Error_Image]]
 
 # Code example (PHP)
 
