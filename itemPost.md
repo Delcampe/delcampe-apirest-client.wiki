@@ -26,3 +26,47 @@ You can pass an array of data in the CURL command (see the PHP code hereunder);
 
 * Seller_Item_Add
 * Seller_Item_Add_Error_Image 
+
+# Code example (PHP)
+
+### New auction item
+
+    $postData = array(
+        'type'   => 'auction',
+        'item'   => array(
+            // MANDATORY DATA
+            'id_country'                 => 0,
+            'id_category'                => 80,
+            'price_starting'             => '1.00', 
+            'price_increment'            => '0.01',
+            'currency'                   => 'EUR',
+            'title'                      => 'My title',
+            'personal_reference'         => 'My personal ref',
+                      
+            //OPTIONAL DATA
+            'price_reserve'              => '5.00',
+            'date_end'                   => '2012-01-20 10:00:00',
+            'duration'                   => 10,
+            'description'                => 'My description',
+            'renew'                      => 2,
+            'option_lastminutebidding'   => false,
+            'option_privatebidding'      => false,
+            'option_subtitle'            => false,
+            'subtitle'                   => 'My subtitle',
+            'option_boldtitle'           => false,
+            'option_highlight'           => false,
+            'option_coloredborder'       => false,
+            'option_toplisting'          => false,
+            'option_topcategory'         => false,
+            'option_topmain'             => false,
+            'option_keepoptionsonrenewal'=> false,
+            'prefered_end_day'           => 'mon',
+            'prefered_end_hour'          => '15:00',
+                      
+            //OPTIONAL IMAGES
+            'images'      => array(
+                'http://www.mypictures.com/pic1.jpg',
+                'http://www.mypictures.com/pic2.jpg'
+            )
+        )
+    );
