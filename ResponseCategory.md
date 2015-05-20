@@ -1,4 +1,4 @@
-ResponseCategory is an XML, returned by some API resources.
+ResponseCategory is an XML, containing category(ies) data.
 
 # Example
 
