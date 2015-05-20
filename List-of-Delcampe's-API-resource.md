@@ -3,7 +3,7 @@
 |/item|POST|Call this resource to add a new auction or fixed price item on the Delcampe website.|
 |/item/bulk|POST|Call this resource to add multiple auction items on the Delcampe website at once.|
 |/item/1234|PUT|Call this resource to update an existing item or to restart a closed item|
-|/item/1234|DELETE|Call this resource to close an item on the Delcampe website|
+|[/item/1234](itemDelete)|DELETE|Call this resource to close an item on the Delcampe website|
 |/item/1234|GET|Call this resource to get data on a specified item|
 |/item/allowedclosereasons|GET|Call this resource to get the list of allowed reasons to close an item|
 |/item/auction/opened|GET|Call this resource to get the list of open auction items.|
