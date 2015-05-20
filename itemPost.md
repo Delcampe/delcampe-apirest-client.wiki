@@ -13,7 +13,7 @@ You can place a maximum of 99 pictures for each item.
 
 |Param|Type|Description|Mandatory|
 |---|---|---|---|
-|token|string|secret token|mandatory|
+|token|string|secret token (see [/seller](sellerPost))|mandatory|
 |data*|array|containing the data needed to create the item|mandatory|
 
 *: in order to send the data, see PHP code example hereunder
