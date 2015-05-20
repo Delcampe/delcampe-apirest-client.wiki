@@ -20,6 +20,6 @@
 |/notification/1234|DELETE|Call this resource to change the status (on/off) of a specific notification|
 |/notification/settings|GET|Call this resource to get your notifications settings.|
 |/notification/settings|POST|Call this resource to add a new notification destination for a specific notification type.|
-|/category|GET|Call this resource to get the list of Delcampe's categories|
+|[/category](category)|GET|Call this resource to get the list of Delcampe's categories|
 |item/1234/buyer|GET|Call this ressource to get the data of one of your buyers|
 |item/1234/buyer/rating|POST|Call this ressource to give a feedback to one of your buyers|
