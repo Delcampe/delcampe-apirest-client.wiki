@@ -51,4 +51,4 @@ As the email address is a preconfigured target, the owner will receive an email 
 
 # How to choose a Delcampe Category for my items?
 
-Like on the website, items should be linked to a category. In your item data to be sent you need to provide a valid category id. To know the list you can call [/category](Category) which returns a list of [ResponseCategory].
+Like on the website, items should be linked to a category. In your item data to be sent you need to provide a valid category id. To know the list you can call [/category](Category) which returns a list of [[ResponseCategory]].
