@@ -4,15 +4,15 @@ This resource call will be placed in a queue and processed later.
 
 # Call
 
-* syntax : /item/:id?token=MyPersonalToken&reason=TestReason&priority=0
+* syntax : /item/:ID?token=:TOKEN&reason=:REASON&priority=:PRIORITY
 * HTTP method : DELETE 
 
 |Parameter|Type|Description|Mandatory|
 |---|---|---|---|
-|ID|int|id of the item you want to close|mandatory|
+|id|int|id of the item you want to close|mandatory|
 |token|string|secret token (see [/seller](sellerPost))|mandatory|
 |reason|string|reason why you want to close the item. Call /item/allowedclosereasons to get a list of valid reasons|optional|
-|priority|int|if you need to close immediately an item on Delcampe website, use priority = 1 |optional|
+|priority|int|if you need to close immediately an item on Delcampe website, use priority = 1, else use priority = 0 (or let it blank) |optional|
 
 # Response
 
