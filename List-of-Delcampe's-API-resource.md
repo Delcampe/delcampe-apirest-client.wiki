@@ -15,7 +15,7 @@
 |[/item/fixedprice/opened](itemFixedPriceOpened)|GET|Call this resource to get the list of open fixed price items|
 |[/item/fixedprice/closed](itemFixedPriceClosed)|GET|Call this resource to get the list of unsold closed fixed price items.|
 |[/item/fixedprice/closed/sold](itemFixedPriceClosedSold)|GET|Call this resource to get the list of sold fixed price items.|
-|/item/reference/MyPersonalReference|GET|Call this resource to get data on a specified item, giving a personal reference|
+|[/item/reference/MyPersonalReference](itemInfoByReference)|GET|Call this resource to get data on a specified item, giving a personal reference|
 |/notification|GET|Call this resource to get a list of available notifications.|
 |/notification/1234|DELETE|Call this resource to change the status (on/off) of a specific notification|
 |/notification/settings|GET|Call this resource to get your notifications settings.|
