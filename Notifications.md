@@ -42,4 +42,15 @@ To update a notification to the latest version, you have to disable the older on
     if (isset($_POST['delcampeNotification'])) {
         $dataWrite = $_POST['delcampeNotification'];
         $parsedXml = simplexml_load_string($dataWrite);
-    }    
+    } 
+
+# List of XML Notifications types you could receive from Delcampe on your feedback URL
+
+* [[Seller_Item_Add]]
+* [[Seller_Item_Add_Error_Image]]
+* [[Seller_Item_Update]]
+* [[Seller_Item_FirstBid]]
+* [[Seller_Item_Close_Sold]]
+* [[Seller_Item_Close_Unsold]]
+* [[Seller_Item_Close_Manually]]
+* [[Seller_Item_Move]]
