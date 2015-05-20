@@ -9,7 +9,7 @@ Call /seller only once per session. Your token will be available during 30 minut
 
 |param|type|description|mandatory|
 |---|---|---|---|
-|data*|array|your personal API key received from Delcampe|mandatory|
+|data*|array|array containing your personal API key received from Delcampe (see example hereunder)|mandatory|
 
 *: in order to send the data, see PHP code example hereunder
 
