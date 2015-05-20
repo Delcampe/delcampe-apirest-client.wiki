@@ -19,7 +19,7 @@ If you want, you can pass, after your token, two more parameters. Those 2 parame
     * /item/auction/closed?token=MyPersonalToken&startingItem=100&numberOfItems=500 : returns 500 items, beginning at the hundredth item.
 
 # Response
-* ResponseItem
+* [[ResponseItem]]
 * format : XML
 
 # Code example (PHP)
