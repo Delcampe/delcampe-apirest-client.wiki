@@ -1,0 +1,1 @@
+[[List of Delcampe's API resource]]
