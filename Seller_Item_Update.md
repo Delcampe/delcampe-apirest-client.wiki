@@ -1,5 +1,5 @@
 * When is it sent ?
-    * after a call of PUT [/item/1234](ItemPut.md), when the request is processed
+    * after a call of PUT [/item/1234](itemPut), when the request is processed
 
 ### Example
 ```
