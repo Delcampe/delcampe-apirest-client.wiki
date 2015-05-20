@@ -12,8 +12,8 @@ Call this resource to get data on a specified item
 
 # Response
 
+* [[ResponseItem]]
 * format : XML
-* [[ResponseItem]], gives you complete data on the specified item 
 
 # Code example (PHP)
 
