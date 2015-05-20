@@ -4,4 +4,4 @@
 * Once you have your personal token, you'll be authorized to call any API resources you need, depending on your access rights.You could begin by calling [/item](itemPost) with POST request method to insert items on the website for example.
 * To get details on every API resource you can call, see [[List of Delcampe's API resource]]
 * To have more information on the different notification types and how to handle them, see [[Notifications]]
-* Common Process : some used cases in common workflows. 
+* [[Common Process]] : some used cases in common workflows. 
