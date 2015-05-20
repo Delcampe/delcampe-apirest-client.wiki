@@ -2,7 +2,6 @@
 * To access the other resource of the Delcampe API REST, you need an **API key** (contact the Delcampe customer service to get one)
 * When you have your API key, call [/seller](sellerPost) with POST HTTP method to get your personal token
 * Once you have your personal token, you'll be authorized to call any API resources you need, depending on your access rights.You could begin by calling [/item](itemPost) with POST request method to insert items on the website for example.
-* To get details on every API resource you can call, click here
-    To have more information on the different notification types and how to handle them, click here.
-    Common Process : some used cases in common workflows. 
-
+* To get details on every API resource you can call, see [[List of Delcampe's API resource]]
+* To have more information on the different notification types and how to handle them, see [[Notifications]]
+* Common Process : some used cases in common workflows. 
