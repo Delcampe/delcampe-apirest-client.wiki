@@ -17,3 +17,6 @@ You can also call this resource to restart a non sold closed item.
 * format : XML
 * [[ResponseSimple]], gives you more information on the resource call result
 
+# Notification
+
+* [[Seller_Item_Update]]
