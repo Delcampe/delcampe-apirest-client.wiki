@@ -35,6 +35,7 @@
 * [[ResponseSimple]]
 * [[ResponseSimpleBulk]]
 * [[ResponseTime]]
+* [[ResponseBuyer]]
 * [[ResponseSeller]]
 * [[ResponseNotification]]
 * [[ResponseNotificationSetting]]
