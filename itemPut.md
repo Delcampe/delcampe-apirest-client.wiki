@@ -4,12 +4,12 @@ You can also call this resource to restart a non sold closed item.
 
 # Call
 
-* syntax : /item/:id?token=MyPersonalToken
+* syntax : /item/:ID?token=:TOKEN
 * HTTP method : PUT 
 
 |parameter|type|description|mandatory|
 |---|---|---|---|
-|ID|int|id of the item you want to update or restart|mandatory|
+|id|int|id of the item you want to update or restart|mandatory|
 |token|string|secret token (see [/seller](sellerPost))|mandatory|
 
 # Response
