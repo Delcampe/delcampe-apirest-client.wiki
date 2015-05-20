@@ -13,7 +13,7 @@
 |[item/1234/buyer](buyerInfo)|GET|Call this ressource to get the data of one of your buyers|
 |item/1234/buyer/rating|POST|Call this ressource to give a feedback to one of your buyers|
 |/item/fixedprice/opened|GET|Call this resource to get the list of open fixed price items|
-|/item/fixedprice/closed|GET|Call this resource to get the list of unsold closed fixed price items.|
+|[/item/fixedprice/closed](itemFixedPriceClosed)|GET|Call this resource to get the list of unsold closed fixed price items.|
 |/item/fixedprice/closed/sold|GET|Call this resource to get the list of sold fixed price items.|
 |/item/reference/MyPersonalReference|GET|Call this resource to get data on a specified item, giving a personal reference|
 |/notification|GET|Call this resource to get a list of available notifications.|
