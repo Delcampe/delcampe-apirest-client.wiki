@@ -9,7 +9,7 @@ Call this ressource to give a feedback to one of your buyers
   * parameter 2 : _array_ : containing the data needed to give a feedback.
 
 # Response
-* ResponseSimple
+* [[ResponseSimple]]
 * format : XML
 
 # Code example (PHP)
