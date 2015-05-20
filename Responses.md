@@ -38,7 +38,7 @@
 * [[ResponseNotification]]
 * [[ResponseNotificationSetting]]
 * [[ResponseCategory]]
-* [ResponseCloseItemReasons](Allowed Close Item Reasons )
+* [[ResponseCloseItemReasons]]
 
 # Example response
 
