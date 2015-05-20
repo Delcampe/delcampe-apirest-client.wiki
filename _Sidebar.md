@@ -2,3 +2,4 @@
 - [[List of Delcampe's API resource]]
 - [[Authorized Values]]
 - [[Responses]]
+- [[Notifications]]
