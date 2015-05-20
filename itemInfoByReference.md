@@ -2,9 +2,10 @@ Call this resource to get data of a specified item by giving a personal referenc
 
 # Call
 
-* syntax : /item/reference/:PERSONAL_REFERENCE?token=:TOKEN
-* syntax : /item/reference/:PERSONAL_REFERENCE/closed?token=:TOKEN : returns only closed items
-* syntax : /item/reference/:PERSONAL_REFERENCE/open?token=:TOKEN : returns only open items
+* syntax : 
+   * /item/reference/:PERSONAL_REFERENCE?token=:TOKEN
+   * /item/reference/:PERSONAL_REFERENCE/closed?token=:TOKEN : returns only closed items
+   * /item/reference/:PERSONAL_REFERENCE/open?token=:TOKEN : returns only open items
 * HTTP method : GET
 
 |Param|Type|Description|Mandatory|
