@@ -15,7 +15,7 @@ The new items will be placed in a queue and processed later.
 
 |Param|Type|Description|Mandatory|
 |---|---|---|---|
-|token|string|secret token|mandatory|
+|token|string|secret token (see [/seller](sellerPost))|mandatory|
 |data*|array|containing the data needed to create an item|mandatory|
 
 *: in order to send the data, see PHP code example hereunder
