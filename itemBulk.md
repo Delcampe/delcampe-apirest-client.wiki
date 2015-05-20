@@ -10,7 +10,7 @@ The new items will be placed in a queue and processed later.
 
 # Call
 
-* syntax : /item/bulk?token=MyPersonalToken
+* syntax : /item/bulk?token=:TOKEN
 * HTTP method : POST
 
 |Param|Type|Description|Mandatory|
