@@ -20,35 +20,35 @@ If you miss it, you can search for it with [/item/auction/closed](ItemAuctionClo
 
 # My item is online but I want to make a change on it
 
-  * Call [/item/1234](ItemPut.md) with PUT request method to modify some fields. Be carefull : some fields cannot be changed if a first bid has been made .
+  * Call [/item/1234](ItemPut) with PUT request method to modify some fields. Be careful : some fields cannot be changed if a first bid has been made.
 
-# There is a bid on my auction #
+# There is a bid on my auction 
 
-When it happens, a notification ["Seller\_Item\_FirstBid"](Notifications#Seller_Item_FirstBid.md) is sent to you by the Delcampe Service. It's important for you to catch it and process it on your side if your item is alread on sale on another place than the Delcampe Website. Indeed, as you have a bidder, you have a potential winner, and you cannot withdraw your item.
+When it happens, a notification [[Seller_Item_FirstBid]] is sent to you by the Delcampe Service. It's important for you to catch it and process it on your side if your item is already on sale on another place than the Delcampe Website. Indeed, as you have a bidder, you have a potential winner, and you cannot withdraw your item.
 
-If you cannot manage this feedback you must leave the exclusive sale of that object to Delcampe.
+If you cannot manage this feedback, you must leave the exclusive sale of that object to Delcampe.
 
-# End of a fixed price sale #
+# End of a fixed price sale
 
-It is the easiest situation, a member of Delcampe website has accepted your price, the service sends you a notification ["Seller\_Item\_Close\_Sold"](Notifications#Seller_Item_Close_Sold.md)
+It is the easiest situation, a member of Delcampe website has accepted your price, the service sends you a notification [[Seller_Item_Close_Sold]]
 
-You can use the API to retrieve the list of all your sold items [/item/fixedprice/closed/sold](ItemFixedPriceClosedSold.md)
+You can use the API to retrieve the list of all your sold items [/item/fixedprice/closed/sold](ItemFixedPriceClosedSold)
 
 # Manage my notifications parameters
 
-There are many notification types. You can retrieve the full list with [/notification](Notification.md).
+There are many notification types. You can retrieve the full list with [/notification](Notifications).
 
-These notifications are sent by email and/or by curl.
+These notifications are sent by email and/or by CURL.
 
 If you decide to use the API to manage your sales, the curl notification is the best way to handle feedbacks.
 
 The most common and easiest use is to set the URL when the Service should send these notifications.
-If you also want to receive notifications by mail, please choose a different email address than the one used in your seller's account. You can do it by using [/notification/settings](NotificationSettingsPost.md)
+If you also want to receive notifications by mail, please choose a different email address than the one used in your seller's account. You can do it by using [/notification/settings](NotificationSettingsPost)
 
-Note also : the recipient is defined by the notification settings of the owner of the items, this is not based on the sender
+Note : the recipient is defined by the notification settings of the owner of the items, this is not based on the sender
 
 As the email address is a preconfigured target, the owner will receive an email for each item sent for instance.
 
-# How to choose a Delcampe Category for my items? #
+# How to choose a Delcampe Category for my items?
 
-Like on the website, items should be linked to a category. In your item data to be sent you need to provide a valid category id. To know the list you can call [/category](Category.md) which returns a list of [ResponseCategory](Category#Response.md)
+Like on the website, items should be linked to a category. In your item data to be sent you need to provide a valid category id. To know the list you can call [/category](Category) which returns a list of [ResponseCategory].
