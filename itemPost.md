@@ -83,7 +83,7 @@ You can pass an array of data in the CURL command (see the PHP code hereunder);
 
 ### New fixed price item
 
-$postData = array(
+    $postData = array(
         'type'   => 'auction',
         'item'   => array(
             // MANDATORY DATA
