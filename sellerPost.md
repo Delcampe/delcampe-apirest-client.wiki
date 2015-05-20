@@ -15,13 +15,8 @@ Call /seller only once per session. Your token will be available during 30 minut
 
 # Response
 
+* [[ResponseSeller]]
 * format : XML
-
-Example of the response body
-    
-    <body>
-        <token>MyPersonalToken</token>
-    </body>
 
 # Code example (PHP)
 
