@@ -20,6 +20,6 @@
 |[/notification/1234](notificationDelete)|DELETE|Call this resource to change the status (on/off) of a specific notification|
 |[/notification/settings](notificationSettingsGet)|GET|Call this resource to get your notifications settings.|
 |[/notification/settings](notificationSettingsPost)|POST|Call this resource to add a new notification destination for a specific notification type.|
-|/seller|GET|Call this resource to get the ID of the seller linked to the given token|
+|[/seller](sellerGet)|GET|Call this resource to get the ID of the seller linked to the given token|
 |[/seller](sellerPost)|POST|Call this resource to authenticate yourself and get a personal token|
 |[/time](time)|GET|Call this resource to get Delcampe's server time|
