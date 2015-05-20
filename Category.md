@@ -22,8 +22,8 @@ For the **lang** parameter, you can specify one of the following values :
 
 # Response
 
+* [[ResponseCategory]]
 * format : XML
-* [[ResponseCategory]] : giving you more information on the function call result 
 
 # Code example (PHP)
 
