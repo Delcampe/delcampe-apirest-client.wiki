@@ -4,8 +4,8 @@ If you want, you can pass, after your token, two more parameters. Those 2 parame
 
 # Call
 
-  * syntax : /item/auction/closed/sold?token=:TOKEN&startingItem=:START&numberOfItems=:LIMIT&order=:ORDER
-  * HTTP method : GET
+* syntax : /item/auction/closed/sold?token=:TOKEN&startingItem=:START&numberOfItems=:LIMIT&order=:ORDER
+* HTTP method : GET
 
 |Param|Type|Description|Mandatory|
 |---|---|---|---|
@@ -20,7 +20,7 @@ If you want, you can pass, after your token, two more parameters. Those 2 parame
 
 # Response
 * [[ResponseItem]]
-  * format : XML
+* format : XML
 
 # Code example (PHP)
 ```
