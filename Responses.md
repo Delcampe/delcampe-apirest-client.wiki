@@ -34,7 +34,7 @@
 * [[ResponseItem]]
 * [[ResponseSimple]]
 * [ResponseTime](time)
-* [[ResponseSeller]]
+* [ResponseSeller](sellerPost)
 * [[ResponseNotification]]
 * [[ResponseNotificationSetting]]
 * [[ResponseCategory]]
