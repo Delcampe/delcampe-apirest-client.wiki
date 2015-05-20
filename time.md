@@ -7,15 +7,8 @@ Call this resource to get Delcampe's server time
 
 # Response
 
+* [[ResponseTime]]
 * format : XML
-
-* response : timestamp : Delcampe's server time
-
-example of the response body
-
-    <body>
-        <time>1327313342</time>
-    </body>
 
 # Code example (PHP)
 
