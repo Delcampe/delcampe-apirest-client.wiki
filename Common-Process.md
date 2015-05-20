@@ -8,13 +8,13 @@
 
 Now, your item is in a queue. It will be added on the Delcampe's website soon. You will be informed by the Delcampe service when your item will be processed and added on the marketplace.
 
-  * [[Notifications Seller_Item_Add]]
+  * [[Seller_Item_Add]]
 
 So, check how to [Manage the notifications parameters](Common Process#Manage_my_notifications_parameters)
 
 # How to retrieve an item previously added on the website?
 
-> With [/item](ItemPost) you can provide a personal reference. This reference is provided in the Notifications [[Notification_Seller_Item_Add]]. As the id of the item is also provided, you can now merge this info.
+> With [/item](ItemPost) you can provide a personal reference. This reference is provided in the Notifications [[Seller_Item_Add]]. As the id of the item is also provided, you can now merge this info.
 
 If you miss it, you can search for it with [/item/auction/closed](ItemAuctionClosed), [/item/fixedprice/closed](ItemFixedPriceClosed), [/item/auction/opened](ItemAuctionOpened), [/item/fixedprice/opened](ItemFixedPriceOpened)
 
