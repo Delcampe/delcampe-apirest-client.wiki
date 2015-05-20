@@ -15,7 +15,7 @@
 |/item/reference/MyPersonalReference|GET|Call this resource to get data on a specified item, giving a personal reference|
 |/seller|GET|Call this resource to get the ID of the seller linked to the given token|
 |[/seller](sellerPost)|POST|Call this resource to authenticate yourself and get a personal token|
-|/time|GET|Call this resource to get Delcampe's server time|
+|[/time](time)|GET|Call this resource to get Delcampe's server time|
 |/notification|GET|Call this resource to get a list of available notifications.|
 |/notification/1234|DELETE|Call this resource to change the status (on/off) of a specific notification|
 |/notification/settings|GET|Call this resource to get your notifications settings.|
