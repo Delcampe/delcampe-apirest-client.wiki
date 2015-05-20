@@ -1,0 +1,25 @@
+|Resources|HTTP Methods|Description|
+|---|---|---|
+|/item|POST|Call this resource to add a new auction or fixed price item on the Delcampe website.|
+|/item/bulk|POST|Call this resource to add multiple auction items on the Delcampe website at once.|
+|/item/1234|PUT|Call this resource to update an existing item or to restart a closed item|
+|/item/1234|DELETE|Call this resource to close an item on the Delcampe website|
+|/item/1234|GET|Call this resource to get data on a specified item|
+|/item/allowedclosereasons|GET|Call this resource to get the list of allowed reasons to close an item|
+|/item/auction/opened|GET|Call this resource to get the list of open auction items.|
+|/item/auction/closed|GET|Call this resource to get the list of unsold closed auction items.|
+|/item/auction/closed/sold|GET|Call this resource to get the list of sold closed auction items.|
+|/item/fixedprice/opened|GET|Call this resource to get the list of open fixed price items|
+|/item/fixedprice/closed|GET|Call this resource to get the list of unsold closed fixed price items.|
+|/item/fixedprice/closed/sold|GET|Call this resource to get the list of sold fixed price items.|
+|/item/reference/MyPersonalReference|GET|Call this resource to get data on a specified item, giving a personal reference|
+|/seller|GET|Call this resource to get the ID of the seller linked to the given token|
+|/seller|POST|Call this resource to authenticate yourself and get a personal token|
+|/time|GET|Call this resource to get Delcampe's server time|
+|/notification|GET|Call this resource to get a list of available notifications.|
+|/notification/1234|DELETE|Call this resource to change the status (on/off) of a specific notification|
+|/notification/settings|GET|Call this resource to get your notifications settings.|
+|/notification/settings|POST|Call this resource to add a new notification destination for a specific notification type.|
+|/category|GET|Call this resource to get the list of Delcampe's categories|
+|item/1234/buyer|GET|Call this ressource to get the data of one of your buyers|
+|item/1234/buyer/rating|POST|Call this ressource to give a feedback to one of your buyers|
