@@ -7,7 +7,7 @@ This resource call will be placed in a queue and processed later.
 * syntax : /item/:ID?token=:TOKEN&reason=:REASON&priority=:PRIORITY
 * HTTP method : DELETE 
 
-|Parameter|Type|Description|Mandatory|
+|Param|Type|Description|Mandatory|
 |---|---|---|---|
 |id|int|id of the item you want to close|mandatory|
 |token|string|secret token (see [/seller](sellerPost))|mandatory|
