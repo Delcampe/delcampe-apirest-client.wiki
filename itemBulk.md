@@ -22,7 +22,7 @@ The new items will be placed in a queue and processed later.
 
 # Response
 
-* [[ResponseSimpleBulk]], giving you more information on the function call result
+* [[ResponseSimpleBulk]]
 * format : XML 
 
 # Notification
