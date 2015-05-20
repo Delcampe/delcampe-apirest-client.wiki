@@ -8,7 +8,7 @@ You can place a maximum of 99 pictures for each item.
 
 # Call
 
-* syntax : /item?token=MyPersonalToken
+* syntax : /item?token=:TOKEN
 * HTTP method : POST
 
 |Param|Type|Description|Mandatory|
