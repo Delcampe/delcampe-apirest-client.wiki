@@ -8,7 +8,7 @@ Call this ressource to give a feedback to one of your buyers
 |Param|Type|Description|Mandatory|
 |---|---|---|---|
 |token|string|secret token (see [/seller](sellerPost))|mandatory|
-|data*|array|Array containing notification type and destination|mandatory|
+|data*|array|Array containing the data needed to give a feedback.|mandatory|
 
 *: in order to send parameters, see PHP code example hereunder
 
