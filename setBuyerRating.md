@@ -2,11 +2,15 @@ Call this ressource to give a feedback to one of your buyers
 
 # Call
 
-* syntax : item/:id/buyer/rating?token=MyPersonalToken
+* syntax : item/:id/buyer/rating?token=:TOKEN
 * HTTP method : POST
 
-  * parameter 1 : string : secret token
-  * parameter 2 : _array_ : containing the data needed to give a feedback.
+|Param|Type|Description|Mandatory|
+|---|---|---|---|
+|token|string|secret token (see [/seller](sellerPost))|mandatory|
+|data*|array|Array containing notification type and destination|mandatory|
+
+*: in order to send parameters, see PHP code example hereunder
 
 # Response
 * [[ResponseSimple]]
