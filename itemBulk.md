@@ -19,3 +19,12 @@ The new items will be placed in a queue and processed later.
 |data*|array|containing the data needed to create an item|mandatory|
 
 *: in order to send the data, see PHP code example hereunder
+
+# Response
+
+* format : XML
+* [[ResponseSimple]], giving you more information on the function call result 
+
+# Notification
+
+* Seller_Item_Add
