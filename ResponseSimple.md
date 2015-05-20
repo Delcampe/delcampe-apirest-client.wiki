@@ -8,7 +8,6 @@ ResponseSimple is an XML, returned by some API resource. It contains the followi
 
 ### If call status is OK
 
-    <!-- If call OK -->
     <body>
         <item>
             <status>Your request was taken into account!</status>
@@ -16,7 +15,8 @@ ResponseSimple is an XML, returned by some API resource. It contains the followi
         </item>
     </body>
 
-    <!-- If call failure -->
+### If call status is failure
+
     <body>
         <item>
             <error>You are not the owner of this item!</error>
