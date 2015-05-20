@@ -4,7 +4,7 @@
 
 * When a fixed price item with quantity > 1 is sold, a new item (with a new id_item) is created, with Quantity = quantity-quantity sold. The new version of this notification includes the tag `<id_parent>`, giving you the id_item of the initial item.
 
-## Example (old version)
+### Example (old version)
 ```
 <?xml version="1.0" encoding="UTF-8"?>
   <Delcampe_Notification>
@@ -18,7 +18,7 @@
   </Delcampe_Notification>
 ```
 
-## Example (new version, with `<id_parent>`)
+### Example (new version, with `<id_parent>`)
 ```
 <?xml version="1.0" encoding="UTF-8"?>
   <Delcampe_Notification>
