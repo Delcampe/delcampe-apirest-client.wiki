@@ -45,7 +45,6 @@ You can place a maximum of 99 pictures for each item.
             'personal_reference'         => 'My personal ref',
                       
             //OPTIONAL DATA
-            'price_reserve'              => '5.00',
             'date_end'                   => '2012-01-20 10:00:00',
             'duration'                   => 10,
             'description'                => 'My description',
