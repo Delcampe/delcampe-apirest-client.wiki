@@ -50,7 +50,6 @@ The new items will be placed in a queue and processed later.
                 'personal_reference'         => 'My personal ref',
                       
                 //OPTIONAL DATA
-                'price_reserve'              => '5.00',
                 'date_end'                   => '2012-01-20 10:00:00',
                 'duration'                   => 10,
                 'description'                => 'My description',
