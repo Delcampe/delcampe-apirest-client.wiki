@@ -84,7 +84,7 @@ You can place a maximum of 99 pictures for each item.
 ### New fixed price item
 
     $postData = array(
-        'type'   => 'auction',
+        'type'   => 'fixedPrice',
         'item'   => array(
             // MANDATORY DATA
             'id_country'                 => 0,
