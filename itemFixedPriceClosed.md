@@ -6,6 +6,7 @@ If you want, you can pass, after your token, two more parameters. Those 2 parame
 
 * syntax : /item/fixedprice/closed?token=:TOKEN&startingItem=:START&numberOfItems=:LIMIT&order=:ORDER
 * HTTP method : GET
+* The maximum amount of results you can retreive is 5000.
 
 |Param|Type|Description|Mandatory|
 |---|---|---|---|
