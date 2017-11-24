@@ -2,6 +2,6 @@ ResponseSeller is an XML, returned by the GET /seller method. It contains the se
 
 ```
 <body>
-  <seller_id>YourIdSeller</seller_id>
+  <token>YourIdSeller</token>
 </body>
 ```
