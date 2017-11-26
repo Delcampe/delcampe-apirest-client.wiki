@@ -9,8 +9,8 @@ Call this resource to get the list of Delcampe's categories you can use in [/ite
 |---|---|---|---|
 |token|string|secret token (see [/seller](sellerPost))|mandatory|
 |lang|string|The language in which you want the categories to appear. Default value : E. See hereunder allowed values|optional|
-|id_parent|int|The parent category ID. If you don't specify a parent category ID, it returns the 8 main categories on Delcampe|optional|
-|show_only_leaves|int|Default value : 0. Possible values : 0 or 1. If set to 1, this resource returns only the categories in which you can post items (the categories leaves from the category tree - without child category). If set to 0, it returns all the categories. |optional|
+|idParent|int|The parent category ID. If you don't specify a parent category ID, it returns the 8 main categories on Delcampe|optional|
+|showOnlyLeaves|int|Default value : 0. Possible values : 0 or 1. If set to 1, this resource returns only the categories in which you can post items (the categories leaves from the category tree - without child category). If set to 0, it returns all the categories. |optional|
 
 For the **lang** parameter, you can specify one of the following values : 
 * E : english
