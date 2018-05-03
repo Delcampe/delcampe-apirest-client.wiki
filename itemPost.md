@@ -56,8 +56,8 @@ You can place a maximum of 99 pictures for each item.
             'option_boldtitle'           => false,
             'option_highlight'           => false,
             'option_coloredborder'       => false,
-            'option_toplisting'          => false,
-            'option_topmain'             => false,
+            'option_toplisting'          => false,    // related to "Highlighting" fee
+            'option_topmain'             => false,    // related to "Item on the homepage" fee
             'option_keepoptionsonrenewal'=> false,
             'prefered_end_day'           => 'mon',
             'prefered_end_hour'          => '15:00',
