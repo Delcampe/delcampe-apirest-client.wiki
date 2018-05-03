@@ -54,7 +54,7 @@ You can place a maximum of 99 pictures for each item.
             'option_subtitle'            => false,
             'subtitle'                   => 'My subtitle',
             'option_boldtitle'           => false,
-            'option_highlight'           => false,
+            'option_highlight'           => false,    // related to "Colour background" fee
             'option_coloredborder'       => false,
             'option_toplisting'          => false,    // related to "Highlighting" fee
             'option_topmain'             => false,    // related to "Item on the homepage" fee
