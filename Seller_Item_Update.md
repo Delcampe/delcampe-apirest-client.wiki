@@ -1,5 +1,5 @@
-* When is it sent ?
-    * after a call of PUT [/item/1234](itemPut), when the request is processed
+### When is it sent?
+When a modification has been made on a specific item through the Delcampe website
 
 ### Example
 ```
