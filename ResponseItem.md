@@ -35,6 +35,11 @@ ResponseItem is an XML, containing item data.
             <option_topcategory>0</option_topcategory>
             <option_toplisting>0</option_toplisting>
             <option_topmain>0</option_topmain>
+
+            <images>
+                <image>...</image>
+                ...
+            </images
         </item>
 
         // SEVERAL ITEMS CAN BE RETURNED AT ONCE, DEPENDING ON YOUR CALL
