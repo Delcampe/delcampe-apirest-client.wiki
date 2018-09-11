@@ -35,9 +35,5 @@ In order to help you, we propose, for each API resource, code samples in PHP. We
 
 * [[How to start]]
 * [[List of Delcampe's API resource]]
-* There is an API forum on the Delcampe's website. Please send an email to mailto:support_api@delcampe.com to ask an access to this forum.
+* There is an API forum on the Delcampe's website. Please [send us an email](support_api@delcampe.com) to ask an access to this forum.
 * Fair use policy: a maximum of 500 000 image update using API calls is allowed per day. 
-
-## Feedback and contact
-
-* [[Contact Delcampe]]
