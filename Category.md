@@ -18,7 +18,7 @@ For the **lang** parameter, you can specify one of the following values :
 * I : italiano
 * S : español
 * G : german
-* N : nederlands
+* D : nederlands
 
 # Response
 
