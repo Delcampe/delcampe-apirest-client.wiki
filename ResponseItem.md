@@ -13,8 +13,8 @@ ResponseItem is an XML, containing item data.
             <subtitle/>
             <personal_reference/>
             <description>My description</description>
+            <fixed_price>0</fixed_price>
             <price_starting>0.01</price_starting>
-            <fixed_price/>
             <price_present>2.00</price_present>
             <price_increment>0.01</price_increment>
             <currency>EUR</currency>
