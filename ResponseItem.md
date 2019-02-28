@@ -57,3 +57,15 @@ ResponseItem is an XML, containing item data.
     <body>
         <error>error message</error>
     </body>
+
+### How to interpret those results
+
+When you retrieve a unique item without any knowledge of its state, it can be confusing to find meaning to all of those fields value.
+Here is how to interpret the different fields:
+- **Auction or Fixed price**: this is related to the selling type. You can determine this information by looking at the prices fields.
+If the field `<fixed_price>` is not empty, then your item has a fixed price.
+On the other side, if the field `<price_starting>`, `<price_present>` or `<price_increment>` is not empty, then your item is an auction.
+
+- **Opened or Closed**: this is related to the field `<date_end>` and `<prefered_end_day>`. If the two dates are the same, then your item is closed. Otherwise it's still open.
+
+- **Sold or not**: this is related to the field `<qty>`". If the value is 0, this means the available stock is 0 and there for the item is sold.
