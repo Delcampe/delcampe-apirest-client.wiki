@@ -3,7 +3,7 @@ Call this resource to add a new notification destination for a specific notifica
   * Email notifications begins with 'Email'
   * XML notifications begins with 'Curl'
 
-For more information about Delcampe's notifications, see Notifications.
+For more information about Delcampe's notifications, see [Notifications](Notifications).
 
 # Call
 
