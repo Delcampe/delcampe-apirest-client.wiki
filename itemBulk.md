@@ -38,39 +38,39 @@ The new items will be placed in a queue and processed later.
 
     for ($i = 0; $i < 5; $i++) {
         $postData = array(
-			// MANDATORY DATA
-			'id_country'                 => 0,
-			'id_category'                => 80,
-			'price_starting'             => '1.00', 
-			'price_increment'            => '0.01',
-			'currency'                   => 'EUR',
-			'title'                      => 'My title auction #'.$i+1,
-			'personal_reference'         => 'My personal ref',
+		// MANDATORY DATA
+		'id_country'                 => 0,
+		'id_category'                => 80,
+		'price_starting'             => '1.00', 
+		'price_increment'            => '0.01',
+		'currency'                   => 'EUR',
+		'title'                      => 'My title auction #'.$i+1,
+		'personal_reference'         => 'My personal ref',
+			  
+		//OPTIONAL DATA
+		'date_end'                   => '2012-01-20 10:00:00',
+		'duration'                   => 10,
+		'description'                => 'My description',
+		'renew'                      => 2,
+		'option_lastminutebidding'   => false,
+		'option_privatebidding'      => false,
+		'option_subtitle'            => false,
+		'subtitle'                   => 'My subtitle',
+		'option_boldtitle'           => false,
+		'option_highlight'           => false,
+		'option_coloredborder'       => false,
+		'option_toplisting'          => false,
+		'option_topcategory'         => false,
+		'option_topmain'             => false,
+		'option_keepoptionsonrenewal'=> false,
+		'prefered_end_day'           => 'mon',
+		'prefered_end_hour'          => '15:00',
 				  
-			//OPTIONAL DATA
-			'date_end'                   => '2012-01-20 10:00:00',
-			'duration'                   => 10,
-			'description'                => 'My description',
-			'renew'                      => 2,
-			'option_lastminutebidding'   => false,
-			'option_privatebidding'      => false,
-			'option_subtitle'            => false,
-			'subtitle'                   => 'My subtitle',
-			'option_boldtitle'           => false,
-			'option_highlight'           => false,
-			'option_coloredborder'       => false,
-			'option_toplisting'          => false,
-			'option_topcategory'         => false,
-			'option_topmain'             => false,
-			'option_keepoptionsonrenewal'=> false,
-			'prefered_end_day'           => 'mon',
-			'prefered_end_hour'          => '15:00',
-				  
-			//OPTIONAL IMAGES
-			'images'      => array(
-				'http://www.mypictures.com/pic1.jpg',
-				'http://www.mypictures.com/pic2.jpg'
-			)
+		//OPTIONAL IMAGES
+		'images'      => array(
+			'http://www.mypictures.com/pic1.jpg',
+			'http://www.mypictures.com/pic2.jpg'
+		)
         );
 
         $dataBulk['items'][] = $postData;
@@ -93,39 +93,39 @@ The new items will be placed in a queue and processed later.
 
     for ($i = 0; $i < 5; $i++) {
         $postData = array(
-			// MANDATORY DATA
-			'id_country'                 => 0,
-			'id_category'                => 80,
-			'fixed_price'                => '1.00', 
-			'currency'                   => 'EUR',
-			'title'                      => 'My title fixed price #'.$i+1,
-			'personal_reference'         => 'My personal ref',
-
-			//OPTIONAL DATA
-			'qty'                        => 3,
-			'date_end'                   => '2012-01-20 10:00:00',
-			'duration'                   => 10,
-			'description'                => 'My description',
-			'renew'                      => 2,
-			'option_lastminutebidding'   => false,
-			'option_privatebidding'      => false,
-			'option_subtitle'            => false,
-			'subtitle'                   => 'My subtitle',
-			'option_boldtitle'           => false,
-			'option_highlight'           => false,
-			'option_coloredborder'       => false,
-			'option_toplisting'          => false,
-			'option_topcategory'         => false,
-			'option_topmain'             => false,
-			'option_keepoptionsonrenewal'=> false,
-			'prefered_end_day'           => 'mon',
-			'prefered_end_hour'          => '15:00',
-				  
-			//OPTIONAL IMAGES
-			'images'      => array(
-				'http://www.mypictures.com/pic1.jpg',
-				'http://www.mypictures.com/pic2.jpg'
-			)
+		// MANDATORY DATA
+		'id_country'                 => 0,
+		'id_category'                => 80,
+		'fixed_price'                => '1.00', 
+		'currency'                   => 'EUR',
+		'title'                      => 'My title fixed price #'.$i+1,
+		'personal_reference'         => 'My personal ref',
+		
+                //OPTIONAL DATA
+		'qty'                        => 3,
+		'date_end'                   => '2012-01-20 10:00:00',
+		'duration'                   => 10,
+		'description'                => 'My description',
+		'renew'                      => 2,
+		'option_lastminutebidding'   => false,
+		'option_privatebidding'      => false,
+		'option_subtitle'            => false,
+		'subtitle'                   => 'My subtitle',
+		'option_boldtitle'           => false,
+		'option_highlight'           => false,
+		'option_coloredborder'       => false,
+		'option_toplisting'          => false,
+		'option_topcategory'         => false,
+		'option_topmain'             => false,
+		'option_keepoptionsonrenewal'=> false,
+		'prefered_end_day'           => 'mon',
+		'prefered_end_hour'          => '15:00',
+			  
+		//OPTIONAL IMAGES
+		'images'      => array(
+			'http://www.mypictures.com/pic1.jpg',
+			'http://www.mypictures.com/pic2.jpg'
+		)
         );
 
         $dataBulk['items'][] = $postData;
