@@ -26,7 +26,7 @@ This resource call will be placed in a queue and processed later.
 # Example (PHP)
 
     //RESOURCE CALL WITH DELETE METHOD
-    $url = 'http://rest.delcampe.net/item/1234?token=MyPersonalToken&reason=TestReason';
+    $url = 'https://rest.delcampe.net/item/1234?token=MyPersonalToken&reason=TestReason';
     $ch = curl_init();
     curl_setopt ($ch, CURLOPT_URL, $url);
     curl_setopt ($ch, CURLOPT_CUSTOMREQUEST, "DELETE");
