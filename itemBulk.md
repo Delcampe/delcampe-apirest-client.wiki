@@ -132,7 +132,7 @@ The new items will be placed in a queue and processed later.
     }
 
     //RESOURCE CALL WITH POST METHOD
-    $url = 'http://rest.delcampe.net/item/bulk?token=MyPersonalToken';
+    $url = 'https://rest.delcampe.net/item/bulk?token=MyPersonalToken';
     $ch = curl_init();
     curl_setopt ($ch, CURLOPT_URL, $url);
     curl_setopt ($ch, CURLOPT_POST, true);
