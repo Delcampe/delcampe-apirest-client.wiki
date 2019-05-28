@@ -17,7 +17,7 @@ Call this function to get the data of one of your buyers.
 
 # Code example (PHP)
 
-    $url = 'http://rest.delcampe.net/item/1234/buyer?token=MyPersonalToken';
+    $url = 'https://rest.delcampe.net/item/1234/buyer?token=MyPersonalToken';
     $ch = curl_init();
     curl_setopt ($ch, CURLOPT_URL, $url);
     curl_setopt ($ch, CURLOPT_CUSTOMREQUEST, "GET");
