@@ -1,4 +1,4 @@
-|Resources|HTTP Methods|Description|
+|Resources|HTTPS Methods|Description|
 |---|---|---|
 |[/category](category)|GET|Call this resource to get the list of Delcampe's categories|
 |[/item](itemPost)|POST|Call this resource to add a new auction or fixed price item on the Delcampe website.|
