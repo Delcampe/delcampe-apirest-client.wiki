@@ -27,7 +27,7 @@ For the **lang** parameter, you can specify one of the following values :
 
 # Code example (PHP)
 
-    $url = 'http://rest.delcampe.net/category?token=MyPersonalToken';
+    $url = 'https://rest.delcampe.net/category?token=MyPersonalToken';
     $ch = curl_init();
     curl_setopt ($ch, CURLOPT_URL, $url);
     curl_setopt ($ch, CURLOPT_CUSTOMREQUEST, "GET");
