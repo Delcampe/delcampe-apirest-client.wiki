@@ -12,7 +12,7 @@ Call this resource to get the list of allowed reasons to close an item, used whe
 
 # Code example (PHP)
 
-    $url = 'http://rest.delcampe.net/item/allowedclosereasons';
+    $url = 'https://rest.delcampe.net/item/allowedclosereasons';
     $ch = curl_init();
     curl_setopt ($ch, CURLOPT_URL, $url);
     curl_setopt ($ch, CURLOPT_CUSTOMREQUEST, "GET");
