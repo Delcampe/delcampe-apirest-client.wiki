@@ -24,7 +24,7 @@ If you want, you can pass, after your token, two more parameters. Those 2 parame
 
 # Code example (PHP)
 ```
-$url = 'http://rest.delcampe.net/item/auction/closed/sold?token=MyPersonalToken';
+$url = 'https://rest.delcampe.net/item/auction/closed/sold?token=MyPersonalToken';
 $ch = curl_init();
 curl_setopt ($ch, CURLOPT_URL, $url);
 curl_setopt ($ch, CURLOPT_CUSTOMREQUEST, "GET");
