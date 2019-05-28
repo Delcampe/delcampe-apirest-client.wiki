@@ -25,7 +25,7 @@ Call /seller only once per session. Your token will be available during 30 minut
         'apikey' => 'MyPersonalApiKey'
     );
 
-    $url = 'http://rest.delcampe.net/seller';
+    $url = 'https://rest.delcampe.net/seller';
     $ch = curl_init();
     curl_setopt ($ch, CURLOPT_URL, $url);
     curl_setopt ($ch, CURLOPT_POST, true);
