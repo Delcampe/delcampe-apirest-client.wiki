@@ -24,7 +24,7 @@ $postData = array(
    'comment'     => 'my comment'
 );
 
-$url = 'http://rest.delcampe.net/item/1234/buyer/rating?token=MyPersonalToken';
+$url = 'https://rest.delcampe.net/item/1234/buyer/rating?token=MyPersonalToken';
 $ch = curl_init();
 curl_setopt ($ch, CURLOPT_URL, $url);
 curl_setopt ($ch, CURLOPT_POST, true);
