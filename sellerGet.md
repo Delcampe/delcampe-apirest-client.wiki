@@ -15,7 +15,7 @@ Call this resource to get the ID of the seller linked to the given token
 
 # Code example (PHP)
 ```
-$url = 'http://rest.delcampe.net/seller?token=MyPersonalToken';
+$url = 'https://rest.delcampe.net/seller?token=MyPersonalToken';
 $ch = curl_init();
 curl_setopt ($ch, CURLOPT_URL, $url);
 curl_setopt ($ch, CURLOPT_CUSTOMREQUEST, "GET");
