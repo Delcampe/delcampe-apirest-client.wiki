@@ -33,7 +33,7 @@ $postData = array(
     'destination'      => 'http://www.mysite.net/feedback_api.php?token=bob'
 );
 
-$url = 'http://rest.delcampe.net/notification/settings?token=MyPersonalToken';
+$url = 'https://rest.delcampe.net/notification/settings?token=MyPersonalToken';
 $ch = curl_init();
 curl_setopt ($ch, CURLOPT_URL, $url);
 curl_setopt ($ch, CURLOPT_POST, true);
