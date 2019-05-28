@@ -19,7 +19,7 @@ Call this resource to get data of a specified item by giving a personal referenc
 
 # Code example (PHP)
 ```
-$url = 'http://rest.delcampe.net/item/reference/MyPersonalRef?token=MyPersonalToken';
+$url = 'https://rest.delcampe.net/item/reference/MyPersonalRef?token=MyPersonalToken';
 $ch = curl_init();
 curl_setopt ($ch, CURLOPT_URL, $url);
 curl_setopt ($ch, CURLOPT_CUSTOMREQUEST, "GET");
