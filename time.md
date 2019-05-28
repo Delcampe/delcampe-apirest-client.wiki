@@ -12,7 +12,7 @@ Call this resource to get Delcampe's server time
 
 # Code example (PHP)
 
-    $url = 'http://rest.delcampe.net/time';
+    $url = 'https://rest.delcampe.net/time';
     $ch = curl_init();
     curl_setopt ($ch, CURLOPT_URL, $url);
     curl_setopt ($ch, CURLOPT_CUSTOMREQUEST, "GET");
