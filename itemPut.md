@@ -40,7 +40,7 @@ You can also call this resource to restart a non sold closed item.
     $postData['item']['action'] = 'restart';
     
     //RESOURCE CALL WITH PUT METHOD
-    $url = 'http://rest.delcampe.net/item/1234?token=MyPersonalToken';
+    $url = 'https://rest.delcampe.net/item/1234?token=MyPersonalToken';
     $ch = curl_init();
     curl_setopt ($ch, CURLOPT_URL, $url);
     curl_setopt ($ch, CURLOPT_POSTFIELDS, http_build_query($postData) );
