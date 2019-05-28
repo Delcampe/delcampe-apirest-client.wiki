@@ -20,7 +20,7 @@ For more information about the Delcampe's notifications, see [[Notifications]].
 ```
 //RESOURCE CALL WITH DELETE METHOD
 
-$url = 'http://rest.delcampe.net/notification/1234?token=MyPersonalTokens';
+$url = 'https://rest.delcampe.net/notification/1234?token=MyPersonalTokens';
 
 $ch = curl_init();
 curl_setopt ($ch, CURLOPT_URL, $url);
