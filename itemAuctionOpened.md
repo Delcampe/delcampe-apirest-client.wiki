@@ -6,7 +6,7 @@ If you want, you can pass, after your token, two more parameters. Those 2 parame
 
 * syntax : /item/auction/opened?token=:TOKEN&startingItem=:START&numberOfItems=:LIMIT&order=:ORDER
 * HTTP method : GET
-* The maximum amount of results you can retreive is 5000.
+* You can only get a maximum of 1000 results per call.
 
 |Param|Type|Description|Mandatory|
 |---|---|---|---|
