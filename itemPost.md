@@ -71,7 +71,7 @@ You can place a maximum of 99 pictures for each item.
     );
 
     //RESOURCE CALL WITH POST METHOD
-    $url = 'http://rest.delcampe.net/item?token=MyPersonalToken';
+    $url = 'https://rest.delcampe.net/item?token=MyPersonalToken';
     $ch = curl_init();
     curl_setopt ($ch, CURLOPT_URL, $url);
     curl_setopt ($ch, CURLOPT_POST, true);
