@@ -4,6 +4,8 @@ This new item will be placed in a queue and processed later.
 
 You can place a maximum of 99 pictures for each item.
 
+The timezone used will be the one associated with your account. You can find it on this page : [general settings](https://www.delcampe.net/en_GB/my-account/settings/general-settings).
+
 **Attention: there's no sandbox to make your tests**. The items you'll send will be seen by every Delcampe member. We encourage you thus to send your Test items in small quantity and to immediately close them when your test is done. 
 
 # Call
