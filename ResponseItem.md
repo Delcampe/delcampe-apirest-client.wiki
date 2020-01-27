@@ -1,5 +1,7 @@
 ResponseItem is an XML, containing item data.
 
+**Caution**: the dates returned will be in UTC
+
 # Example
 
 ### if call OK 
