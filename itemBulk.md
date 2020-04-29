@@ -39,7 +39,6 @@ The new items will be placed in a queue and processed later.
     for ($i = 0; $i < 5; $i++) {
         $postData = array(
 		// MANDATORY DATA
-		'id_country'                 => 0,
 		'id_category'                => 80,
 		'price_starting'             => '1.00', 
 		'price_increment'            => '0.01',
@@ -94,7 +93,6 @@ The new items will be placed in a queue and processed later.
     for ($i = 0; $i < 5; $i++) {
         $postData = array(
 		// MANDATORY DATA
-		'id_country'                 => 0,
 		'id_category'                => 80,
 		'fixed_price'                => '1.00', 
 		'currency'                   => 'EUR',
