@@ -38,7 +38,6 @@ The timezone used will be the one associated with your account. You can find it 
         'type'   => 'auction',
         'item'   => array(
             // MANDATORY DATA
-            'id_country'                 => 0,
             'id_category'                => 80,
             'price_starting'             => '1.00', 
             'price_increment'            => '0.01',
@@ -88,7 +87,6 @@ The timezone used will be the one associated with your account. You can find it 
         'type'   => 'fixedPrice',
         'item'   => array(
             // MANDATORY DATA
-            'id_country'                 => 0,
             'id_category'                => 80,
             'fixed_price'                => '1.00', 
             'currency'                   => 'EUR',
