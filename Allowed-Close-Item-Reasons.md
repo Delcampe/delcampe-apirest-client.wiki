@@ -2,8 +2,12 @@ Call this resource to get the list of allowed reasons to close an item, used whe
 
 # Call
 
-* syntax : /item/allowedclosereasons
+* syntax : /item/allowedclosereasons?token=:TOKEN
 * HTTP method : GET 
+
+|Param|Type|Description|Mandatory|
+|---|---|---|---|
+|token|string|secret token (see [/seller](sellerPost))|mandatory|
 
 # Response
 
@@ -12,7 +16,7 @@ Call this resource to get the list of allowed reasons to close an item, used whe
 
 # Code example (PHP)
 
-    $url = 'https://rest.delcampe.net/item/allowedclosereasons';
+    $url = 'https://rest.delcampe.net/item/allowedclosereasons?token=MyPersonalToken';
     $ch = curl_init();
     curl_setopt ($ch, CURLOPT_URL, $url);
     curl_setopt ($ch, CURLOPT_CUSTOMREQUEST, "GET");
