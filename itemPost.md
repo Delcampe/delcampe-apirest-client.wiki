@@ -44,6 +44,7 @@ The timezone used will be the one associated with your account. You can find it 
             'currency'                   => 'EUR',
             'title'                      => 'My title',
             'personal_reference'         => 'My personal ref',
+            'id_shipping_model'          => '1',
                       
             //OPTIONAL DATA
             'date_end'                   => '2012-01-20 10:00:00',

@@ -32,7 +32,8 @@ You can also call this resource to restart a non sold closed item.
             'title'              => 'My title',
             'personal_reference' => 'My personal ref',
             'qty'                => 3,
-            'description'        => 'My description'
+            'description'        => 'My description',
+            'id_shipping_model'          => '1'
         )
     );
 
