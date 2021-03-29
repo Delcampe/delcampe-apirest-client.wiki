@@ -17,7 +17,7 @@
 |[/item/fixedprice/closed/sold](itemFixedPriceClosedSold)|GET|Call this resource to get the list of sold fixed price items.|
 |[/item/reference/MyPersonalReference](itemInfoByReference)|GET|Call this resource to get data on a specified item, giving a personal reference|
 |[/notification](notification)|GET|Call this resource to get a list of available notifications.|
-|[/notification/1234](notificationDelete)|DELETE|Call this resource to change the status (on/off) of a specific notification|
+|[/notification/1234](notificationDelete)|DELETE|Call this resource to remove a specific notification|
 |[/notification/settings](notificationSettingsGet)|GET|Call this resource to get your notifications settings.|
 |[/notification/settings](notificationSettingsPost)|POST|Call this resource to add a new notification destination for a specific notification type.|
 |[/seller](sellerGet)|GET|Call this resource to get the ID of the seller linked to the given token|
