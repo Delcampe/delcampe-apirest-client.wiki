@@ -10,7 +10,7 @@ Call this resource to get the ID of the seller linked to the given token
 |token|string|secret token (see [/seller](sellerPost))|mandatory|
 
 # Response
-* [[ResponseSellerToken]]
+* [[ResponseSellerGet]]
 * format : XML
 
 # Code example (PHP)
