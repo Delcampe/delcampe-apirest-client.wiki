@@ -1,4 +1,4 @@
-Call this resource to get the ID of the seller linked to the given token
+Call this resource to get information about the seller linked to the given token
 
 # Call
 
