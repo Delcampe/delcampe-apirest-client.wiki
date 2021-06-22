@@ -63,6 +63,7 @@ The timezone used will be the one associated with your account. You can find it 
             'option_keepoptionsonrenewal'=> false,
             'prefered_end_day'           => 'mon',
             'prefered_end_hour'          => '15:00',
+            'weight'                     => '50'      // mandatory if fee template used is a weight type
                       
             //OPTIONAL IMAGES
             'images'      => array(
