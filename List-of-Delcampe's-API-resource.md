@@ -22,4 +22,6 @@
 |[/notification/settings](notificationSettingsPost)|POST|Call this resource to add a new notification destination for a specific notification type.|
 |[/seller](sellerGet)|GET|Call this resource to get the ID of the seller linked to the given token|
 |[/seller](sellerPost)|POST|Call this resource to authenticate yourself and get a personal token|
+|[/shippingConditions](shippingConditions)|GET|Call this resource to get your textual shipping conditions|
+|[/shippingModels](shippingModelsGet)|GET|Call this resource to get your shipping models|
 |[/time](time)|GET|Call this resource to get Delcampe's server time|
