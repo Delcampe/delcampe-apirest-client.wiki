@@ -61,3 +61,11 @@ The day you want the sale to be closed
     * sat : Saterday
     * sun : Sunday 
 
+
+### id_shipping_model
+
+This is the id of one of your fee template created on the Delcampe website
+**Mandatory if [/shippingConditions](shippingConditions) returns false.**
+    
+* Data type : integer
+* Accepted values : call [/shippingModels](shippingModelsGet)
