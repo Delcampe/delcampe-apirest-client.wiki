@@ -45,6 +45,7 @@ The new items will be placed in a queue and processed later.
 		'currency'                   => 'EUR',
 		'title'                      => 'My title auction #'.$i+1,
 		'personal_reference'         => 'My personal ref',
+                'id_shipping_model'          => '1',
 			  
 		//OPTIONAL DATA
 		'date_end'                   => '2012-01-20 10:00:00',
@@ -64,6 +65,7 @@ The new items will be placed in a queue and processed later.
 		'option_keepoptionsonrenewal'=> false,
 		'prefered_end_day'           => 'mon',
 		'prefered_end_hour'          => '15:00',
+                'weight'                     => '50'      // mandatory if fee template used is a weight type
 				  
 		//OPTIONAL IMAGES
 		'images'      => array(
