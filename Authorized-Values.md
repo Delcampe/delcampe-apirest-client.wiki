@@ -69,3 +69,7 @@ This is the id of one of your fee template created on the Delcampe website
     
 * Data type : integer
 * Accepted values : call [/shippingModels](shippingModelsGet)
+
+### weight
+
+The weight field should only be filled in when specifying a fee template. (expressed in grams)
