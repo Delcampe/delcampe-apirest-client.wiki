@@ -76,4 +76,4 @@ The weight field should only be filled in when specifying a fee template. (expre
 
 ### images
 
-The images field is required. You can add from 1 to 99 images.
+The images field is required. You must add from 1 to 99 images.
