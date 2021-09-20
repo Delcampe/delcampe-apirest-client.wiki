@@ -73,3 +73,7 @@ This is the id of one of your fee template created on the Delcampe website
 ### weight
 
 The weight field should only be filled in when specifying a fee template. (expressed in grams)
+
+### images
+
+The images field is required. You can add from 1 to 99 images.
