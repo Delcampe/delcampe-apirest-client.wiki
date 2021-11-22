@@ -2,6 +2,8 @@ Call this resource to update an existing item. If you update the images of an it
 
 You can also call this resource to restart a non sold closed item. 
 
+You cannot update an item for which at least one quantity has been sold.
+
 # Call
 
 * syntax : /item/:ID?token=:TOKEN
