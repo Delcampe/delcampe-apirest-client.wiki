@@ -8,7 +8,6 @@ This is the matching category on the Delcampe Marketplace Website
     
 * Data type : integer
 * Accepted values and their meaning : call [/category](Category)
-* You can use the following links to get ready-to-use printable list: [ALL Categories](http://www.delcampe.net/categories_print.php?language=E&site=0)
 
 ### currency
 
