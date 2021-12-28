@@ -18,6 +18,7 @@ Currency of the price
 * Accepted values and their meanings
     * EUR : Euro
     * USD : United States dollar
+    * AUD : Australian dollar
     * GBP : Pound sterling
     * CAD : Canadian dollar
     * CHF : Swiss franc 
