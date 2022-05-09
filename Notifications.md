@@ -54,3 +54,4 @@ To update a notification to the latest version, you have to disable the older on
 * [[Seller_Item_Close_Unsold]]
 * [[Seller_Item_Close_Manually]]
 * [[Seller_Item_Move]]
+* [[Seller_Item_Restart]]
