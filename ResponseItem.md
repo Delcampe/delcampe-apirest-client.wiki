@@ -9,7 +9,6 @@ ResponseItem is an XML, containing item data.
     <body>
         <item>
             <id_item>0123456789</id_item>
-            <id_country>0</id_country>
             <id_category>9</id_category>
             <title>My title</title>
             <subtitle/>
