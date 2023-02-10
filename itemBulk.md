@@ -24,6 +24,10 @@ The new items will be placed in a queue and processed later.
 
 * [[ResponseSimpleBulk]]
 * format : XML 
+* headers:
+  * X-RateLimit-Remaining (remaining count available until reset)
+  * X-RateLimit-Reset (reset timestamp indicator)
+  * X-RateLimit-Limit (user rate total limitation by 24h)
 
 # Notification
 
