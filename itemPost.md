@@ -24,6 +24,10 @@ The timezone used will be the one associated with your account. You can find it 
 
 * [[ResponseSimple]]
 * format : XML
+* headers:
+  * X-RateLimit-Remaining (remaining count available until reset)
+  * X-RateLimit-Reset (reset timestamp indicator)
+  * X-RateLimit-Limit (user rate total limitation by 24h)
 
 # Notification
 
