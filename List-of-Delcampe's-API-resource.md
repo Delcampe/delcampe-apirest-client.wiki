@@ -2,6 +2,7 @@
 |---|---|---|
 |[/category](category)|GET|Call this resource to get the list of Delcampe's categories|
 |[/item](itemPost)|POST|Call this resource to add a new auction or fixed price item on the Delcampe website.|
+|[/item/rate-limit](itemRateLimit)|GET|Call this resource to get your limit current count|
 |[/item/1234](itemGet)|GET|Call this resource to get data on a specified item|
 |[/item/1234](itemPut)|PUT|Call this resource to update an existing item or to restart a closed item|
 |[/item/1234](itemDelete)|DELETE|Call this resource to close an item on the Delcampe website|
