@@ -65,7 +65,7 @@ The new items will be placed in a queue and processed later.
 		'option_keepoptionsonrenewal'=> false,
 		'prefered_end_day'           => 'mon',
 		'prefered_end_hour'          => '15:00',
-                'weight'                     => '50'      // mandatory if fee template used is a weight type
+                'weight'                     => '50',      // mandatory if fee template used is a weight type
 				  
 		//OPTIONAL IMAGES
 		'images'      => array(
