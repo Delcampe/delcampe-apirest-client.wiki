@@ -60,7 +60,6 @@ The timezone used will be the one associated with your account. You can find it 
             'option_coloredborder'       => false,
             'option_toplisting'          => false,    // related to "Highlighting" fee
             'option_topmain'             => false,    // related to "Item on the homepage" fee
-            'option_keepoptionsonrenewal'=> false,
             'prefered_end_day'           => 'mon',
             'prefered_end_hour'          => '15:00',
             'weight'                     => '50'      // mandatory if fee template used is a weight type
@@ -108,7 +107,6 @@ The timezone used will be the one associated with your account. You can find it 
             'option_toplisting'          => false,
             'option_topcategory'         => false,
             'option_topmain'             => false,
-            'option_keepoptionsonrenewal'=> false,
             'prefered_end_day'           => 'mon',
             'prefered_end_hour'          => '15:00',
                       
