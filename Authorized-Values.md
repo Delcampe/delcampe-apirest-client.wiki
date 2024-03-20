@@ -47,7 +47,7 @@ Number of times the sale should be renewed if the item is not sold
     * 4 : renew the sale 4 times
     * 5 : renew the sale 5 times
     * 10 : renew the sale 10 times
-    * 99 : renew the sale 99 times 
+    * 99 : renew until sold (deprecated)
 
 ### prefered_end_day
 
