@@ -37,9 +37,9 @@ Duration of the sale
 ### renew
 
 Number of times the sale should be renewed if the item is not sold
-* Data type : integer
+* Data type : integer|string
 * Accepted values and their meanings
-    * *null* : renew until sold
+    * "null" (string) : renew until sold
     * 0 : the sale will not be renewed
     * 1 : renew the sale 1 time
     * 2 : renew the sale 2 times
