@@ -14,6 +14,7 @@ ResponseItem is an XML, containing item data.
             <subtitle/>
             <personal_reference/>
             <description>My description</description>
+            <selling_type>bid</selling_type>
             <fixed_price>0</fixed_price>
             <price_starting>0.01</price_starting>
             <price_present>2.00</price_present>
