@@ -7,15 +7,17 @@
 |[/item/1234](itemPut)|PUT|Call this resource to update an existing item or to restart a closed item|
 |[/item/1234](itemDelete)|DELETE|Call this resource to close an item on the Delcampe website|
 |[/item/allowedclosereasons](Allowed-Close-Item-Reasons)|GET|Call this resource to get the list of allowed reasons to close an item|
+|[/item/opened](itemAuctionOpened)|GET|Call this resource to get the list of open auction items.|
+|[/item/closed](itemAuctionOpened)|GET|Call this resource to get the list of open auction items.|
 |[/item/auction/opened](itemAuctionOpened)|GET|Call this resource to get the list of open auction items.|
 |[/item/auction/closed](itemAuctionClosed)|GET|Call this resource to get the list of unsold closed auction items.|
 |[/item/auction/closed/sold](itemAuctionClosedSold)|GET|Call this resource to get the list of sold closed auction items.|
-|[/item/bulk](itemBulk)|POST|Call this resource to add multiple auction items on the Delcampe website at once.|
-|[item/1234/buyer](buyerInfo)|GET|Call this ressource to get the data of one of your buyers|
-|[item/1234/buyer/rating](setBuyerRating)|POST|Call this ressource to give a feedback to one of your buyers|
 |[/item/fixedprice/opened](itemFixedPriceOpened)|GET|Call this resource to get the list of open fixed price items|
 |[/item/fixedprice/closed](itemFixedPriceClosed)|GET|Call this resource to get the list of unsold closed fixed price items.|
 |[/item/fixedprice/closed/sold](itemFixedPriceClosedSold)|GET|Call this resource to get the list of sold fixed price items.|
+|[/item/bulk](itemBulk)|POST|Call this resource to add multiple auction items on the Delcampe website at once.|
+|[item/1234/buyer](buyerInfo)|GET|Call this ressource to get the data of one of your buyers|
+|[item/1234/buyer/rating](setBuyerRating)|POST|Call this ressource to give a feedback to one of your buyers|
 |[/item/reference/MyPersonalReference](itemInfoByReference)|GET|Call this resource to get data on a specified item, giving a personal reference|
 |[/notification](notification)|GET|Call this resource to get a list of available notifications.|
 |[/notification/1234](notificationPut)|PUT|Call this resource to change the status (on/off) of a specific notification|
