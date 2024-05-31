@@ -7,7 +7,7 @@ If you want, you can pass, after your token, two more parameters. Those 2 parame
   * syntax : /item/closed?token=:TOKEN&startingItem=:START&numberOfItems=:LIMIT&order=:ORDER
   * HTTP method : GET.
   * The maximum amount of results you can retreive is 1000.
-  * Items are order by id
+  * Items are ordered by id
 
 |Param|Type|Description|Mandatory|
 |---|---|---|---|
