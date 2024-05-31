@@ -1,4 +1,4 @@
-Call this resource to get the list of closed items.
+Call this resource to get the list of closed items. (unsold)
 
 If you want, you can pass, after your token, two more parameters. Those 2 parameters will be used, on our side, in a LIMIT x,y SQL statement.
 
