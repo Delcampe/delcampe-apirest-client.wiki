@@ -9,6 +9,7 @@
 |[/item/allowedclosereasons](Allowed-Close-Item-Reasons)|GET|Call this resource to get the list of allowed reasons to close an item|
 |[/item/opened](itemOpened)|GET|Call this resource to get the list of open items.|
 |[/item/closed](itemClosed)|GET|Call this resource to get the list of closed items.|
+|[/item/sold](itemSold)|GET|Call this resource to get the list of sold items.|
 |[/item/auction/opened](itemAuctionOpened)|GET|Call this resource to get the list of open auction items.|
 |[/item/auction/closed](itemAuctionClosed)|GET|Call this resource to get the list of unsold closed auction items.|
 |[/item/auction/closed/sold](itemAuctionClosedSold)|GET|Call this resource to get the list of sold closed auction items.|
