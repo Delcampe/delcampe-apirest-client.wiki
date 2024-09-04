@@ -20,6 +20,8 @@ ResponseItem is an XML, containing item data.
             <price_present>2.00</price_present>
             <price_increment>0.01</price_increment>
             <currency>EUR</currency>
+            <creation_date>2011-01-19 00:00:00</creation_date>
+            <date_start>2011-01-19 00:00:00</date_start>
             <date_end>2011-01-20 00:00:00</date_end>
             <duration>7</duration>
             <prefered_end_day/>
