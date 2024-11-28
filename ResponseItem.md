@@ -14,6 +14,7 @@ ResponseItem is an XML, containing item data.
             <subtitle/>
             <personal_reference/>
             <description>My description</description>
+            <status>open</status>
             <selling_type>bid</selling_type>
             <fixed_price>0</fixed_price>
             <price_starting>0.01</price_starting>
@@ -90,9 +91,7 @@ Here is how to interpret the different fields:
 
 >If the field `<price_starting>`, `<price_present>` or `<price_increment>` is not empty, then your item is an auction.
 
-- **Opened or Closed**: this is related to the field `<date_end>` and `<prefered_end_day>`.
-
->If the two dates are the same, then your item is closed. Otherwise it's still open.
+- **Status**: the possible values are `open`, `closed`, `archived`, `deleted`, `pending`.
 
 - **Sold or not**: this is related to the field `<qty>`". 
 
