@@ -65,6 +65,7 @@ If you call resource [/item/auction/opened](itemAuctionOpened) :
                     <subtitle/>
                     <personal_reference/>
                     <description>My description</description>
+                    <status>open</status>
                     <price_starting>0.01</price_starting>
                     <fixed_price/>
                     <price_present>2.00</price_present>
