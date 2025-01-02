@@ -11,6 +11,7 @@ When a payment is received
     <Notification_Data>
         <id_bill>123</id_bill>
         <total_amount>10€</total_amount>
+        <seller_amount>9€</seller_amount>
         <seller_nickname>nickname</seller_nickname>
         <buyer_comment>comment</buyer_comment>
         <transaction_id>456</transaction_id>
