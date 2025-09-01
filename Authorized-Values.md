@@ -9,18 +9,9 @@ This is the matching category on the Delcampe Marketplace Website
 * Data type : integer
 * Accepted values and their meaning : call [/category](Category)
 
-### currency
+### currency (deprecated)
 
-Currency of the price
-
-* Data type : string
-* Accepted values and their meanings
-    * EUR : Euro
-    * USD : United States dollar
-    * AUD : Australian dollar
-    * GBP : Pound sterling
-    * CAD : Canadian dollar
-    * CHF : Swiss franc 
+Currency of the price. This field is ignored and the seller's currency is used instead
 
 ### duration
 
