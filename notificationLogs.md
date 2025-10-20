@@ -1,6 +1,6 @@
 Call this resource to get the logs of all delcampe's notifications sent to your server.
 
-For more information about Delcampe's notifications, see Notifications.
+For more information about Delcampe's notifications, see [[Notifications]].
 
 # Call
 
