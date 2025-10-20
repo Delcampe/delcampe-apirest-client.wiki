@@ -1,6 +1,6 @@
 Call this resource to get your notifications settings.
 
-For more information about Delcampe's notifications, see Notifications.
+For more information about Delcampe's notifications, see [[Notifications]].
 
 # Call
 
