@@ -31,6 +31,9 @@ ResponseItem is an XML, containing item data.
             <renew>0</renew>
             <bids>1</bids>
             <shipping-model-id>1</shipping-model-id>
+            <weight>10</weight>
+            <visit_count>53</visit_count>
+            <follower_count>2</follower_count>
             <option_boldtitle>0</option_boldtitle>
             <option_coloredborder>0</option_coloredborder>
             <option_highlight>0</option_highlight>
