@@ -11,6 +11,7 @@ ResponseBill is an XML, containing item data.
             <id>1234</id>
             <trackings count="1">
                 <tracking>
+                    <id>456</id>
                     <delivery_service>bpost</delivery_service>
                     <tracking_number>123456</tracking_number>
                     <tracking_link>https://track.bpost.cloud/123456</tracking_link>
