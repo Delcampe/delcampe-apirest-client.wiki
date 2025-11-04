@@ -1,4 +1,4 @@
-ResponseCategory is an XML, containing delivery services data.
+ResponseDeliveryService is an XML, containing delivery services data.
 
 # Example
 
