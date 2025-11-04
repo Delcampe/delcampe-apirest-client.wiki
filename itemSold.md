@@ -21,7 +21,7 @@ If you want, you can pass, after your token, two more parameters. Those 2 parame
     * /item/sold?token=MyPersonalToken&startingItem=100&numberOfItems=500 : returns 500 items, beginning at the hundredth item.
 
 # Response
-* [[ResponseItem]]
+* [[ResponseSoldItem]]
 * format : XML
 
 # Code example (PHP)
