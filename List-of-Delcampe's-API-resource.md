@@ -1,6 +1,7 @@
 |Resources|HTTPS Methods|Description|
 |---|---|---|
 |[/category](category)|GET|Call this resource to get the list of Delcampe's categories|
+|[/delivery-services](delivery-services)|GET|Call this resource to get the list of Delcampe's delivery services|
 |[/item](itemPost)|POST|Call this resource to add a new auction or fixed price item on the Delcampe website.|
 |[/item/rate-limit](itemRateLimit)|GET|Call this resource to get your limit current count|
 |[/item/1234](itemGet)|GET|Call this resource to get data on a specified item|
