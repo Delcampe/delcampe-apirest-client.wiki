@@ -2,7 +2,7 @@ Call this resource to get trackings on a specified bill
 
 # Call
 
-* syntax : /bill/:ID/tracking?token=:TOKEN
+* syntax : /bill/:ID/trackings?token=:TOKEN
 * HTTP method : GET 
 
 |Param|Type|Description|Mandatory|
