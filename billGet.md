@@ -7,7 +7,7 @@ Call this resource to get data on a specified bill
 
 |Param|Type|Description|Mandatory|
 |---|---|---|---|
-|id|int|id of the item|mandatory
+|id|int|id of the bill|mandatory
 |token|string|secret token (see [/seller](sellerPost))|mandatory|
 
 # Response
