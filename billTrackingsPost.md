@@ -27,7 +27,7 @@ Call this resource to add a new tracking on an existing bill.
     $postData = array(
         'delivery_service' => 'bpost',
         'tracking_number' => '12345',
-        'tracking_type' => 'send',
+        'tracking_type' => 'send', // Allowed values: 'send' or 'return'
     );
 
     //RESOURCE CALL WITH POST METHOD
