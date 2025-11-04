@@ -30,7 +30,6 @@ Call this resource to edit tracking on an existing bill.
         'tracking_number' => '456789',
     );
 
-    //RESOURCE CALL WITH POST METHOD
     $url = 'https://rest.delcampe.net/bill/1234/trackings/send?token=MyPersonalToken';
     $ch = curl_init();
     curl_setopt ($ch, CURLOPT_URL, $url);
