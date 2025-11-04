@@ -1,10 +1,6 @@
-ResponseBill is an XML, containing item data.
-
-**Caution**: the dates returned will be in UTC
+ResponseBill is an XML, containing bill trackings data.
 
 # Example
-
-### if call OK 
 
     <body>
         <trackings count="2">
