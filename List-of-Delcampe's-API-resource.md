@@ -1,5 +1,6 @@
 |Resources|HTTPS Methods|Description|
 |---|---|---|
+|[/bill/1234](billGet)|GET|Call this resource to get data on a specified bill|
 |[/category](category)|GET|Call this resource to get the list of Delcampe's categories|
 |[/delivery-services](delivery-services)|GET|Call this resource to get the list of Delcampe's delivery services|
 |[/item](itemPost)|POST|Call this resource to add a new auction or fixed price item on the Delcampe website.|
