@@ -15,3 +15,5 @@ ResponseBill is an XML, containing bill trackings data.
             </tracking>
         </tracking>
     </body>
+
+- **Tracking type**: the possible values are `send` or `return`.
