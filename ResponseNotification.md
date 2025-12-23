@@ -21,6 +21,7 @@ ResponseNotification is an XML containing the available notifications from Delca
                 <notification>Curl_Seller_Item_Add_Error_Image</notification>
                 <notification>Curl_Seller_Item_Move</notification>
                 <notification>Curl_Seller_Item_Update</notification>
+                <notification>Curl_Seller_Item_Cancelled</notification>
             </body>
     </Notification_Data>
 </Delcampe_Notification>
