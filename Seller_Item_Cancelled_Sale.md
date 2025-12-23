@@ -1,5 +1,5 @@
 ### When is it sent?
-When an item has been cancelled
+When an item sale has been cancelled
 
 ### Example
 ```
