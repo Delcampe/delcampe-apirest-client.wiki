@@ -57,3 +57,4 @@ To update a notification to the latest version, you have to disable the older on
 * [[Seller_Item_Restart]]
 * [[Seller_Item_Cancelled_Sale]]
 * [[Seller_Payment_Received]]
+* [[Publish_Item_Error]]
