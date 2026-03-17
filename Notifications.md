@@ -55,6 +55,6 @@ To update a notification to the latest version, you have to delete the older one
 * [[Seller_Item_Close_Manually]]
 * [[Seller_Item_Move]]
 * [[Seller_Item_Restart]]
-* [[Seller_Item_Cancelled_Sale]]
+* [[Seller_Item_Cancelled]]
 * [[Seller_Payment_Received]]
 * [[Publish_Item_Error]]
