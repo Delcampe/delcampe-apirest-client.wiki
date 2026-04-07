@@ -10,6 +10,8 @@ For more information about Delcampe's notifications, see [[Notifications]].
 |Param|Type|Description|Mandatory|
 |---|---|---|---|
 |token|string|secret token (see [/seller](sellerPost))|mandatory|
+|from|date|the from date in ISO time (2026-04-07T21:41:00) |optional|
+|to|date|the to date in ISO time (2026-04-07T21:41:00)|optional|
 
 # Response
 * [[ResponseLog]]
