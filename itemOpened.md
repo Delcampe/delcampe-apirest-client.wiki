@@ -12,8 +12,8 @@ If you want, you can pass, after your token, two more parameters. Those 2 parame
 |Param|Type|Description|Mandatory|
 |---|---|---|---|
 |token|string|secret token (see [/seller](sellerPost))|mandatory|
-|start|int|the first item you want to be returned|optional|
-|limit|int|the number of items you want to be returned|optional|
+|startingItem|int|the first item you want to be returned|optional|
+|numberOfItems|int|the number of items you want to be returned|optional|
 |order|string|'asc' : returns the items in ascending order; 'desc' : returns the items in descending order|optional|
 
 * examples :
