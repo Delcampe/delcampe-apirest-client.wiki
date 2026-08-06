@@ -78,7 +78,8 @@ If you call resource [/item/auction/opened](itemAuctionOpened) :
                     <prefered_end_day/>
                     <prefered_end_hour/>
                     <qty/>
-                    <renew>0</renew>
+                    <renew></renew>
+                    <renew_count>150</renew>
                     <bids>1</bids>
                     <option_boldtitle>0</option_boldtitle>
                     <option_coloredborder>0</option_coloredborder>

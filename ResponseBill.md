@@ -38,7 +38,8 @@ ResponseBill is an XML, containing item data.
                     <prefered_end_day/>
                     <prefered_end_hour/>
                     <qty/>
-                    <renew>0</renew>
+                    <renew></renew>
+                    <renew_count>150</renew>
                     <bids>1</bids>
                     <shipping-model-id>1</shipping-model-id>
                     <weight>10</weight>
