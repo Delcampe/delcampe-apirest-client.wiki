@@ -1,3 +1,12 @@
+## ⚠️ Deprecated - use the new Seller API
+
+This client targets the legacy Delcampe **`/rest`** API, **deprecated since 5 October 2026**. It stays fully operational and your existing keys keep working until **`/rest` is switched off on 5 October 2027**.
+
+New integrations should use the **Delcampe Seller API (`/v1`)** instead.
+
+📖 Reference, Postman collection and a call-by-call migration guide:
+**https://developers.delcampe.net/**
+
 * Using the documentation and examples, you should try to call a basic API resource : [/time](time). Doing so, you'll be able to check if everything is OK on your side. This simple resource does not require any authentication.
 * To access the other resource of the Delcampe API REST, you need an **API key** (contact the Delcampe customer service to get one)
 * When you have your API key, call [/seller](sellerPost) with POST HTTP method to get your personal token
